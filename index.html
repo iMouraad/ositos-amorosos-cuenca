@@ -9,7 +9,8 @@
 <meta property="og:description" content="Sorprende a quien quieres con un osito que le lleva flores y un recuerdo para toda la vida.">
 <meta property="og:image" content="img/logo.jpg">
 <meta name="theme-color" content="#F7C6D0">
-<link rel="icon" href="img/logo.jpg">
+<link rel="icon" href="img/logo.webp">
+<link rel="preload" as="image" href="img/carrusel/mini/01.webp" imagesrcset="img/carrusel/mini/01.webp 640w, img/carrusel/01.webp 1600w" imagesizes="(min-width:760px) 50vw, 100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
@@ -24,14 +25,15 @@
   --titulos:'Fredoka',system-ui,sans-serif; --texto:'Nunito',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:hidden}
 body{font-family:var(--texto);color:var(--marron);background:var(--crema);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-family:var(--titulos);line-height:1.15;font-weight:600}
 h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:.6rem}
-.contenedor{width:min(1120px,100% - 40px);margin-inline:auto}
-section{padding:72px 0}
+.contenedor{width:min(1200px,100% - 32px);margin-inline:auto}
+section{padding:clamp(52px,8vw,104px) 0}
 .centro{text-align:center}
 .lead{color:var(--marron-suave);max-width:620px;margin:0 auto 2rem;font-size:1.05rem}
 
@@ -82,7 +84,7 @@ nav a:hover{color:var(--marron)}
 .puntos{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:7px}
 .puntos button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.6);cursor:pointer;padding:0;transition:all .2s}
 .puntos button.activo{background:#fff;width:24px;border-radius:6px}
-.hero-texto h1{font-size:clamp(1.9rem,6.5vw,3.2rem);margin-bottom:1rem}
+.hero-texto h1{font-size:clamp(1.8rem,2.6vw + 1rem,3.1rem);margin-bottom:1rem}
 .hero-texto p{font-size:1.1rem;color:var(--marron-suave);margin-bottom:1.6rem}
 
 /* Novedades */
@@ -103,7 +105,7 @@ nav a:hover{color:var(--marron)}
 .tarjeta h3{font-size:1.02rem;padding:12px 14px 14px;text-align:center}
 
 /* Galería */
-.gal{padding:64px 0}
+.gal{padding:clamp(48px,7vw,90px) 0;content-visibility:auto;contain-intrinsic-size:auto 1400px}
 .gal:nth-of-type(odd){background:var(--crema)}
 .gal:nth-of-type(even){background:var(--rosa-suave)}
 .gal h2{font-size:clamp(1.6rem,4.5vw,2.2rem)}
@@ -117,7 +119,7 @@ nav a:hover{color:var(--marron)}
 /* Visor de fotos */
 .visor{position:fixed;inset:0;background:rgba(40,25,20,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
 .visor.abierto{display:flex}
-.visor img{max-height:86vh;max-width:100%;border-radius:12px}
+.visor img{max-height:86vh;max-height:86dvh;max-width:100%;border-radius:12px}
 .visor .ph{width:min(80vw,500px);aspect-ratio:1/1;border-radius:12px}
 .visor button{position:absolute;background:rgba(255,255,255,.9);border:none;width:46px;height:46px;border-radius:50%;font-size:1.5rem;cursor:pointer;color:var(--marron)}
 .visor .cerrar{top:16px;right:16px}
@@ -139,7 +141,7 @@ nav a:hover{color:var(--marron)}
 
 /* Redes y videos */
 #redes{background:var(--crema)}
-.videos{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;margin:0 -20px 1.6rem;scrollbar-width:none}
+.videos{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 18px;margin:0 -16px 1.6rem;scrollbar-width:none}
 .videos::-webkit-scrollbar{display:none}
 .video{flex:0 0 72%;scroll-snap-align:center;position:relative;aspect-ratio:9/16;border-radius:var(--radio);overflow:hidden;background:var(--marron);box-shadow:var(--sombra)}
 .video img,.video video,.video .ph{width:100%;height:100%;object-fit:cover}
@@ -172,22 +174,50 @@ footer small{opacity:.7}
 @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 @media (prefers-reduced-motion:reduce){.wa-flotante{animation:none}.pista{transition:none}}
 
-/* Computadora */
+/* Celulares pequeños (iPhone SE, Android chicos) */
+@media (max-width:359px){
+  body{font-size:16px}
+  .marca span{font-size:.95rem}
+  .btn-wa{padding:13px 20px;font-size:1rem}
+  .tarjeta h3{font-size:.92rem;padding:10px}
+  .grilla{gap:8px}
+}
+/* Celular acostado */
+@media (orientation:landscape) and (max-height:520px){
+  .hero{grid-template-columns:1fr 1fr;align-items:center}
+  .carrusel{aspect-ratio:auto;height:78vh;height:78dvh}
+  .hero-texto h1{font-size:1.6rem}
+  .video{flex-basis:30%}
+}
+/* Tablets */
 @media (min-width:760px){
-  section{padding:96px 0}
-  nav ul{display:flex}
+  nav ul{display:none}
   .barra .btn-wa .txt{display:inline}
-  .hero{grid-template-columns:1.05fr 1fr;align-items:center;gap:48px}
+  .hero{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
   .hero-texto{order:-1}
-  .carrusel{aspect-ratio:4/5}
-  .nov{grid-template-columns:1fr 1.1fr;padding:32px;gap:40px}
-  .tarjetas{grid-template-columns:repeat(4,1fr);gap:20px}
-  .grilla{grid-template-columns:repeat(4,1fr);gap:16px}
-  .nos{grid-template-columns:1fr 1.2fr;gap:56px}
+  .carrusel{max-height:calc(100dvh - 120px)}
+  .nov{grid-template-columns:1fr 1.1fr;padding:28px;gap:32px}
+  .tarjetas{grid-template-columns:repeat(2,1fr);gap:18px}
+  .grilla{grid-template-columns:repeat(3,1fr);gap:14px}
+  .nos{grid-template-columns:1fr 1.2fr;gap:44px}
   .videos{overflow:visible;margin:0 auto 2rem;padding:0;justify-content:center;max-width:900px}
   .video{flex:1 1 0}
   .pasos{grid-template-columns:repeat(2,1fr)}
-  .contacto-caja{padding:52px}
+  .contacto-caja{padding:48px}
+}
+/* Laptops y computadoras */
+@media (min-width:1024px){
+  nav ul{display:flex}
+  .hero{grid-template-columns:1.05fr 1fr;gap:56px}
+  .tarjetas{grid-template-columns:repeat(4,1fr);gap:20px}
+  .grilla{grid-template-columns:repeat(4,1fr);gap:16px}
+  .nos{gap:56px}
+}
+/* Monitores grandes */
+@media (min-width:1440px){
+  body{font-size:18px}
+  .contenedor{width:min(1320px,100% - 64px)}
+  .videos{max-width:1000px}
 }
 </style>
 </head>
@@ -195,7 +225,7 @@ footer small{opacity:.7}
 
 <header>
   <div class="contenedor barra">
-    <a href="#inicio" class="marca"><img class="logo" data-src="img/logo.jpg" alt="Logo Ositos Amorosos Cuenca"><span>Ositos Amorosos<br>Cuenca</span></a>
+    <a href="#inicio" class="marca"><img class="logo" data-src="img/logo.webp" alt="Logo Ositos Amorosos Cuenca"><span>Ositos Amorosos<br>Cuenca</span></a>
     <nav><ul>
       <li><a href="#servicio">Servicio</a></li>
       <li><a href="#como">Cómo funciona</a></li>
@@ -268,7 +298,7 @@ footer small{opacity:.7}
 <!-- 3.5 QUIÉNES SOMOS -->
 <section id="nosotros">
   <div class="contenedor nos">
-    <div class="nos-foto"><img data-src="img/nosotros/equipo.jpg" alt="El equipo de Ositos Amorosos Cuenca"></div>
+    <div class="nos-foto"><img data-src="img/nosotros/equipo.jpg" data-modo="auto" data-sizes="(min-width:760px) 45vw, 100vw" alt="El equipo de Ositos Amorosos Cuenca"></div>
     <div>
       <h2>Quiénes somos</h2>
       <p>Somos Ositos Amorosos Cuenca: ositos que llevan flores, regalos y cariño a quien tú elijas. Nos encanta ser parte de ese momento especial y dejarlo grabado para que lo recuerdes siempre.</p>
@@ -307,7 +337,7 @@ footer small{opacity:.7}
 </main>
 
 <footer>
-  <img class="logo" data-src="img/logo.jpg" alt="Logo Ositos Amorosos Cuenca">
+  <img class="logo" data-src="img/logo.webp" alt="Logo Ositos Amorosos Cuenca">
   <strong style="font-family:var(--titulos);font-size:1.2rem">Ositos Amorosos Cuenca</strong>
   <div class="iconos">
     <a href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><use href="#ico-tt"/></svg></a>
@@ -392,14 +422,25 @@ const $ = (s,c=document)=>c.querySelector(s);
 const waURL = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg||"Hola")}`;
 
 // Imagen con respaldo: si el archivo no existe aún, muestra un recuadro rosa con su nombre
-function img(src, alt, etiqueta){
-  const el = document.createElement("img");
-  el.src = src; el.alt = alt||""; el.loading = "lazy"; el.decoding = "async";
-  el.onerror = () => { const d=document.createElement("div"); d.className="ph "+(el.className||""); d.textContent=etiqueta||src.split("/").slice(-2).join("/"); el.replaceWith(d); };
+// Imágenes: cada foto existe en dos tamaños WebP: mini (640px) y completa.
+// modo "mini" para cuadrículas, "full" para el visor, "auto" deja que el navegador elija, "orig" usa la ruta tal cual.
+// Si la versión WebP no existe todavía (foto nueva sin optimizar), usa el archivo original; si tampoco existe, muestra un recuadro.
+function rutas(src){ const b=src.replace(/\.(jpe?g|png|webp)$/i,""); const i=b.lastIndexOf("/"); return {mini:`${b.slice(0,i)}/mini/${b.slice(i+1)}.webp`, full:`${b}.webp`}; }
+function img(src, alt, etiqueta, modo="mini", sizes){
+  const el=document.createElement("img"), r=rutas(src);
+  el.alt=alt||""; el.loading="lazy"; el.decoding="async";
+  if(modo==="orig") el.src=src;
+  else if(modo==="full") el.src=r.full;
+  else if(modo==="auto"){ el.src=r.mini; el.srcset=`${r.mini} 640w, ${r.full} 1600w`; el.sizes=sizes||"100vw"; }
+  else el.src=r.mini;
+  let intento=0;
+  el.onerror=()=>{ if(intento===0 && modo!=="orig"){ intento=1; el.removeAttribute("srcset"); el.src=src; return; }
+    const d=document.createElement("div"); d.className="ph "+(el.className||""); d.textContent=etiqueta||src.split("/").slice(-2).join("/"); el.replaceWith(d); };
   return el;
 }
 document.querySelectorAll("img[data-src]").forEach(e=>{
-  const n = img(e.dataset.src, e.alt, e.classList.contains("logo")?"logo":null); n.className=e.className; n.loading="eager"; e.replaceWith(n);
+  const n=img(e.dataset.src, e.alt, e.classList.contains("logo")?"logo":null, e.dataset.modo||"orig", e.dataset.sizes);
+  n.className=e.className; if(e.classList.contains("logo")){n.loading="eager"; n.width=n.height=46;} e.replaceWith(n);
 });
 function enlazarWA(){document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waURL(a.dataset.wa);a.target="_blank";a.rel="noopener"})}
 
@@ -409,7 +450,7 @@ function enlazarWA(){document.querySelectorAll("[data-wa]").forEach(a=>{a.href=w
   const fotos=CONFIG.carrusel; let i=0, timer;
   fotos.forEach((f,k)=>{
     const s=document.createElement("div"); s.className="slide";
-    const im=img("img/carrusel/"+f,"Sorpresa de Ositos Amorosos "+(k+1),"carrusel/"+f); if(k===0) im.loading="eager";
+    const im=img("img/carrusel/"+f,"Sorpresa de Ositos Amorosos "+(k+1),"carrusel/"+f,"auto","(min-width:760px) 50vw, 100vw"); if(k===0){ im.loading="eager"; im.fetchPriority="high"; }
     s.appendChild(im); pista.appendChild(s);
     const b=document.createElement("button"); b.setAttribute("aria-label","Ir a la foto "+(k+1)); b.onclick=()=>ir(k,true); puntos.appendChild(b);
   });
@@ -431,7 +472,7 @@ function enlazarWA(){document.querySelectorAll("[data-wa]").forEach(a=>{a.href=w
   const a=$(".btn-wa",sec); a.dataset.wa=n.mensajeWA; $("span",a).textContent=n.boton;
   const m=$(".nov-media",sec);
   if(n.video){ const v=document.createElement("video"); v.src=n.video; v.muted=true; v.loop=true; v.autoplay=true; v.playsInline=true; m.appendChild(v); }
-  else m.appendChild(img(n.imagen,n.titulo,"novedades/"+n.imagen.split("/").pop()));
+  else m.appendChild(img(n.imagen,n.titulo,"novedades/"+n.imagen.split("/").pop(),"auto","(min-width:760px) 45vw, 100vw"));
   sec.hidden=false;
 })();
 
@@ -444,7 +485,7 @@ CONFIG.tarjetas.forEach(t=>{
 
 // Galería + visor
 const visor=$("#visor"); let lista=[], pos=0;
-function mostrar(){ const cont=$(".visor-cont",visor); cont.innerHTML=""; const im=img(lista[pos].src,lista[pos].alt); im.loading="eager"; cont.appendChild(im); }
+function mostrar(){ const cont=$(".visor-cont",visor); cont.innerHTML=""; const im=img(lista[pos].src,lista[pos].alt,null,"full"); im.loading="eager"; cont.appendChild(im); }
 function abrir(l,k){ lista=l; pos=k; mostrar(); visor.classList.add("abierto"); document.body.style.overflow="hidden"; }
 function cerrar(){ visor.classList.remove("abierto"); document.body.style.overflow=""; }
 $(".cerrar",visor).onclick=cerrar; visor.onclick=e=>{if(e.target===visor)cerrar()};
