@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ositos Amorosos Cuenca | Sorpresas con ositos, flores y regalos</title>
 <meta name="description" content="En Cuenca, nuestros ositos entregan flores y regalos con música, cariño y video del momento. Reserva por WhatsApp.">
 <meta property="og:title" content="Ositos Amorosos Cuenca">
@@ -13,287 +13,383 @@
 <meta property="og:locale" content="es_EC">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://imouraad.github.io/ositos-amorosos-cuenca/">
-<meta name="theme-color" content="#F7C6D0">
+<meta name="theme-color" content="#FFF4EC">
 <link rel="icon" href="img/logo.webp">
-<link rel="preload" as="image" href="img/carrusel/mini/01.webp" imagesrcset="img/carrusel/mini/01.webp 640w, img/carrusel/01.webp 1600w" imagesizes="(min-width:760px) 50vw, 100vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/carrusel/mini/01.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --curva:cubic-bezier(0.22,1,0.36,1);
-  --rosa:#F7C6D0; --rosa-suave:#FDEEF1; --rosa-fuerte:#E890A5;
-  --durazno:#FBDCC8; --lila:#E3D6F3;
-  --crema:#FFF8F0; --blanco:#FFFDFB;
-  --marron:#4A3228; --marron-suave:#7A5C50;
+  --rosa:#F6BFCD; --rosa-suave:#FDECF1; --rosa-fuerte:#E5708F; --rosa-hondo:#C9506F;
+  --durazno:#FBD3BD; --lila:#DCCBF2; --menta:#CFEBDD; --mantequilla:#FCE9B8;
+  --crema:#FFF4EC; --blanco:#FFFCF9;
+  --marron:#3E2A22; --marron-suave:#77594D;
   --wa:#1FB155; --wa-osc:#168A42;
-  --radio:22px; --sombra:0 10px 30px rgba(74,50,40,.10);
+  --curva:cubic-bezier(0.22,1,0.36,1);
+  --sombra:0 18px 40px -18px rgba(62,42,34,.35);
+  --sombra-suave:0 10px 30px -12px rgba(62,42,34,.22);
   --titulos:'Fredoka',system-ui,sans-serif; --texto:'Nunito',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:hidden}
-body{overflow-x:hidden}
-body{font-family:var(--texto);color:var(--marron);background:var(--crema);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{font-family:var(--texto);color:var(--marron);background:var(--crema);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--titulos);line-height:1.15;font-weight:600;text-wrap:balance}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--titulos);line-height:1.08;font-weight:600;text-wrap:balance;letter-spacing:-.01em}
 p,li,summary{text-wrap:pretty}
-h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:.6rem}
-.contenedor{width:min(1200px,100% - 32px);margin-inline:auto}
-section{padding:clamp(52px,8vw,104px) 0;scroll-margin-top:60px}
+.contenedor{width:min(1200px,100% - 36px);margin-inline:auto}
+section{position:relative;padding:clamp(64px,9vw,120px) 0;scroll-margin-top:72px}
 .centro{text-align:center}
-.lead{color:var(--marron-suave);max-width:620px;margin:0 auto 2rem;font-size:1.05rem}
+.lead{color:var(--marron-suave);max-width:600px;margin:0 auto 2.4rem;font-size:1.08rem}
+.etiqueta-sec{display:inline-flex;align-items:center;gap:8px;font-family:var(--titulos);font-weight:600;font-size:.9rem;color:var(--rosa-hondo);background:#fff;border-radius:999px;padding:6px 14px 6px 10px;box-shadow:var(--sombra-suave);margin-bottom:16px}
+.etiqueta-sec svg{width:18px;height:18px}
+h2.grande{font-size:clamp(2.1rem,5.4vw,3.6rem);margin-bottom:.8rem}
+h2 em{font-style:normal;color:var(--rosa-fuerte);position:relative;white-space:nowrap}
+h2 em::after{content:"";position:absolute;left:-4px;right:-4px;bottom:.02em;height:.32em;background:var(--rosa);opacity:.55;border-radius:6px;z-index:-1}
 
 /* Botones */
-.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--wa);color:#fff;text-decoration:none;font-family:var(--titulos);font-weight:600;font-size:1.08rem;padding:15px 26px;border-radius:999px;box-shadow:0 8px 22px rgba(31,177,85,.35);transition:transform .3s var(--curva),background .3s var(--curva)}
-.btn-wa:hover{background:var(--wa-osc);transform:translateY(-2px)}
+.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;background:var(--wa);color:#fff;text-decoration:none;font-family:var(--titulos);font-weight:600;font-size:1.1rem;padding:16px 28px;border-radius:999px;box-shadow:0 12px 26px -8px rgba(31,177,85,.6), inset 0 -3px 0 rgba(0,0,0,.12);transition:transform .4s var(--curva),background .3s var(--curva),box-shadow .4s var(--curva);will-change:transform}
+.btn-wa:hover{background:var(--wa-osc);transform:translateY(-3px);box-shadow:0 18px 32px -10px rgba(31,177,85,.65), inset 0 -3px 0 rgba(0,0,0,.12)}
+.btn-wa:active{transform:scale(.97)}
 .btn-wa svg{width:22px;height:22px;flex:none}
-.btn-sec{display:inline-block;background:#fff;border:2px solid var(--rosa-fuerte);color:var(--marron);font-family:var(--titulos);font-weight:600;padding:11px 22px;border-radius:999px;cursor:pointer;font-size:1rem}
-
-/* Placeholder de fotos que aún no llegan */
-.ph{width:100%;height:100%;background:repeating-linear-gradient(45deg,var(--rosa-suave) 0 14px,#fff6f8 14px 28px);display:flex;align-items:center;justify-content:center;color:var(--rosa-fuerte);font-family:var(--titulos);font-size:.9rem;text-align:center;padding:10px}
-
-/* Decoración: corazones y huellitas */
-.deco{position:relative;overflow:hidden}
-.deco::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='%23F2A9BA' fill-opacity='.35'%3E%3Cpath d='M30 42c-6-8-20-4-18 7 2 8 18 18 18 18s16-10 18-18c2-11-12-15-18-7z'/%3E%3Cpath d='M160 150c-4-6-14-3-13 5 1 6 13 13 13 13s12-7 13-13c1-8-9-11-13-5z'/%3E%3C/g%3E%3Cg fill='%23C9B3E6' fill-opacity='.35'%3E%3Cellipse cx='150' cy='52' rx='9' ry='8'/%3E%3Ccircle cx='138' cy='38' r='4'/%3E%3Ccircle cx='147' cy='33' r='4'/%3E%3Ccircle cx='157' cy='34' r='4'/%3E%3Ccircle cx='164' cy='41' r='4'/%3E%3Cellipse cx='55' cy='165' rx='8' ry='7'/%3E%3Ccircle cx='44' cy='153' r='3.5'/%3E%3Ccircle cx='52' cy='148' r='3.5'/%3E%3Ccircle cx='61' cy='149' r='3.5'/%3E%3Ccircle cx='67' cy='156' r='3.5'/%3E%3C/g%3E%3C/svg%3E");}
-.deco > *{position:relative}
-h2.corazon::after{content:"";display:block;width:34px;height:14px;margin:.5rem auto 0;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 14'%3E%3Cpath d='M0 7h11M23 7h11' stroke='%23E890A5' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M17 12s-5-3-5-6.2C12 4 13.2 3 14.6 3c1 0 1.8.6 2.4 1.4C17.6 3.6 18.4 3 19.4 3 20.8 3 22 4 22 5.8 22 9 17 12 17 12z' fill='%23E890A5'/%3E%3C/svg%3E") center/contain no-repeat}
-
-/* Animación al bajar */
-.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--curva),transform .7s var(--curva)}
-.reveal.visible{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
-/* Accesibilidad y estados */
-.saltar{position:absolute;left:12px;top:-60px;z-index:200;background:var(--marron);color:#fff;padding:10px 16px;border-radius:12px;font-weight:700;text-decoration:none;transition:top .3s var(--curva)}
+.btn-sec{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--rosa);color:var(--marron);font-family:var(--titulos);font-weight:600;padding:13px 24px;border-radius:999px;cursor:pointer;font-size:1rem;transition:transform .4s var(--curva),background .3s var(--curva),border-color .3s var(--curva)}
+.btn-sec:hover{background:var(--rosa-suave);border-color:var(--rosa-fuerte);transform:translateY(-2px)}
+.btn-sec:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--rosa-fuerte);outline-offset:3px;border-radius:10px}
+.saltar{position:absolute;left:12px;top:-60px;z-index:300;background:var(--marron);color:#fff;padding:10px 16px;border-radius:12px;font-weight:700;text-decoration:none;transition:top .3s var(--curva)}
 .saltar:focus{top:12px}
-:focus-visible{outline:3px solid var(--rosa-fuerte);outline-offset:3px}
-.btn-wa:active,.btn-sec:active,.btn-red:active,.flecha:active,.play:active{transform:scale(.98)}
-.btn-sec,.btn-red{transition:transform .3s var(--curva),background .3s var(--curva)}
-.btn-sec:hover{background:var(--rosa-suave)}
-.btn-red:hover{background:#5d4135}
 
-/* Prueba bajo el botón del inicio */
-.prueba{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;list-style:none}
-.prueba li{background:#fff;border:1px solid rgba(232,144,165,.35);border-radius:999px;padding:6px 14px;font-size:.875rem;font-weight:700;color:var(--marron-suave)}
+/* Placeholder */
+.ph{width:100%;height:100%;background:repeating-linear-gradient(45deg,var(--rosa-suave) 0 14px,#fff6f8 14px 28px);display:flex;align-items:center;justify-content:center;color:var(--rosa-fuerte);font-family:var(--titulos);font-size:.85rem;text-align:center;padding:10px}
 
-/* Frase grande que se ilumina palabra por palabra */
-#lema{background:var(--crema);padding:clamp(72px,12vw,140px) 0}
-#lema p{font-family:var(--titulos);font-weight:600;font-size:clamp(1.875rem,4.2vw,3.75rem);line-height:1.12;max-width:860px;margin:0 auto;text-align:center;text-wrap:balance}
-#lema .pal{color:var(--marron);opacity:.28;transition:opacity .5s var(--curva)}
-#lema .pal.on{opacity:1}
-#lema .pal.rosa.on{color:var(--rosa-fuerte)}
-@media (prefers-reduced-motion:reduce){#lema .pal{opacity:1;transition:none}}
+/* Olas separadoras */
+.ola{position:absolute;left:0;right:0;height:clamp(28px,5vw,64px);pointer-events:none;z-index:1}
+.ola svg{width:100%;height:100%;display:block}
+.ola.arriba{top:-1px}.ola.abajo{bottom:-1px;transform:scaleY(-1)}
 
-/* Preguntas frecuentes */
-#preguntas{background:var(--blanco)}
-.faq{max-width:780px;margin:0 auto;display:grid;gap:12px;text-align:left}
-.faq details{background:#fff;border:1px solid rgba(232,144,165,.3);border-radius:18px;box-shadow:0 4px 14px rgba(74,50,40,.05)}
-.faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 20px;font-family:var(--titulos);font-weight:600;font-size:1.06rem;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:20px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--rosa-fuerte);border-bottom:2.5px solid var(--rosa-fuerte);transform:translateY(-70%) rotate(45deg);transition:transform .5s var(--curva)}
-.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
-.faq details p{padding:0 20px 20px;color:var(--marron-suave)}
-
-/* Menú en celular y tablet */
-.menu-btn{display:none;width:44px;height:44px;border:none;background:#fff;border-radius:50%;box-shadow:var(--sombra);cursor:pointer;position:relative}
-.menu-btn span{position:absolute;left:13px;right:13px;height:2.5px;background:var(--marron);border-radius:2px;transition:transform .5s var(--curva),opacity .3s var(--curva)}
-.menu-btn span:nth-child(1){top:16px}.menu-btn span:nth-child(2){top:21px}.menu-btn span:nth-child(3){top:26px}
+/* ============ ENCABEZADO FLOTANTE ============ */
+header{position:fixed;top:12px;left:0;right:0;z-index:100;display:flex;justify-content:center;pointer-events:none}
+.barra{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;width:min(1120px,100% - 24px);height:64px;padding:0 10px 0 10px;background:rgba(255,252,249,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.8);border-radius:999px;box-shadow:0 10px 30px -14px rgba(62,42,34,.3);transition:transform .5s var(--curva)}
+header.escondido .barra{transform:translateY(-130%)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--rosa);border:2px solid #fff;box-shadow:var(--sombra-suave)}
+.marca span{font-family:var(--titulos);font-weight:600;font-size:1.02rem;line-height:1.05}
+nav ul{display:none;list-style:none;gap:4px}
+nav a{display:block;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--marron-suave);padding:8px 14px;border-radius:999px;transition:background .3s var(--curva),color .3s var(--curva)}
+nav a:hover{background:var(--rosa-suave);color:var(--marron)}
+nav a[aria-current]{background:var(--marron);color:#fff}
+.acciones-barra{display:flex;gap:8px;align-items:center}
+.barra .btn-wa{padding:11px 16px;font-size:.95rem;box-shadow:0 8px 18px -8px rgba(31,177,85,.6)}
+.barra .btn-wa .txt{display:none}
+.menu-btn{width:46px;height:46px;border:none;background:#fff;border-radius:50%;box-shadow:var(--sombra-suave);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:14px;right:14px;height:2.5px;background:var(--marron);border-radius:2px;transition:transform .5s var(--curva),opacity .3s var(--curva)}
+.menu-btn span:nth-child(1){top:17px}.menu-btn span:nth-child(2){top:22px}.menu-btn span:nth-child(3){top:27px}
 .menu-abierto .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
 .menu-abierto .menu-btn span:nth-child(2){opacity:0}
 .menu-abierto .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
-.panel{position:fixed;inset:68px 0 0;z-index:49;background:rgba(255,248,240,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;opacity:0;pointer-events:none;transition:opacity .4s var(--curva)}
-.panel a{font-family:var(--titulos);font-size:1.875rem;font-weight:600;text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .5s var(--curva),transform .5s var(--curva)}
+.panel{position:fixed;inset:0;z-index:90;background:rgba(255,244,236,.95);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;opacity:0;pointer-events:none;transition:opacity .45s var(--curva)}
+.panel a{font-family:var(--titulos);font-size:2rem;font-weight:600;text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .5s var(--curva),transform .5s var(--curva)}
+.panel .btn-wa{font-size:1.1rem;margin-top:14px}
 .menu-abierto .panel{opacity:1;pointer-events:auto}
 .menu-abierto .panel a{opacity:1;transform:none}
 .menu-abierto .panel a:nth-child(2){transition-delay:60ms}.menu-abierto .panel a:nth-child(3){transition-delay:120ms}.menu-abierto .panel a:nth-child(4){transition-delay:180ms}.menu-abierto .panel a:nth-child(5){transition-delay:240ms}.menu-abierto .panel a:nth-child(6){transition-delay:300ms}
-.panel .btn-wa{font-size:1.08rem;margin-top:12px;opacity:0;transform:translateY(24px);transition:opacity .5s var(--curva) 340ms,transform .5s var(--curva) 340ms}
-.menu-abierto .panel .btn-wa{opacity:1;transform:none}
-@media (max-width:1023px){.menu-btn{display:block}.acciones-barra{display:flex;gap:10px;align-items:center}}
-@media (min-width:1024px){.panel{display:none}}
-@media (prefers-reduced-motion:reduce){.panel a,.panel .btn-wa{transform:none!important;transition:opacity .2s!important}}
-nav a[aria-current]{color:var(--marron);text-decoration:underline;text-decoration-color:var(--rosa-fuerte);text-underline-offset:6px;text-decoration-thickness:2px}
 
-/* Encabezado */
-header{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(232,144,165,.25)}
-.barra{display:flex;align-items:center;justify-content:space-between;height:68px}
-.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--rosa);border:2px solid #fff;box-shadow:var(--sombra)}
-.logo.ph{font-size:.55rem;padding:0}
-.marca span{font-family:var(--titulos);font-weight:600;font-size:1.1rem;line-height:1.1}
-nav ul{display:none;list-style:none;gap:26px}
-nav a{text-decoration:none;font-weight:600;color:var(--marron-suave)}
-nav a:hover{color:var(--marron)}
-.barra .btn-wa{padding:10px 16px;font-size:.95rem}
-.barra .btn-wa .txt{display:none}
+/* ============ INICIO ============ */
+#inicio{min-height:100vh;min-height:100svh;padding:112px 0 90px;background:var(--crema);overflow:hidden;display:flex;align-items:center}
+.manchas{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.mancha{position:absolute;border-radius:50%;filter:blur(60px);opacity:.75;animation:flotar 14s ease-in-out infinite alternate}
+.mancha.m1{width:46vmax;height:46vmax;background:var(--rosa);top:-14vmax;right:-12vmax}
+.mancha.m2{width:34vmax;height:34vmax;background:var(--durazno);bottom:-12vmax;left:-10vmax;animation-delay:-5s}
+.mancha.m3{width:24vmax;height:24vmax;background:var(--lila);top:40%;left:38%;animation-delay:-9s;opacity:.55}
+@keyframes flotar{to{transform:translate3d(4vmax,3vmax,0) scale(1.08)}}
+.corazones{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.corazones span{position:absolute;bottom:-40px;width:var(--t,18px);height:var(--t,18px);opacity:0;animation:subir var(--d,12s) linear infinite;animation-delay:var(--r,0s)}
+.corazones svg{width:100%;height:100%;fill:var(--c,var(--rosa-fuerte))}
+@keyframes subir{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:.7}90%{opacity:.5}100%{transform:translate(var(--x,30px),-110vh) rotate(25deg);opacity:0}}
+.hero{position:relative;z-index:2;display:grid;gap:28px;grid-template-areas:"titulo" "fotos" "texto"}
+.hero-titulo{grid-area:titulo}
+.hero-texto{grid-area:texto}
+.hero-fotos{grid-area:fotos}
+.chip-inicio{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:7px 14px 7px 8px;font-weight:800;font-size:.85rem;box-shadow:var(--sombra-suave);margin-bottom:18px}
+.chip-inicio .punto{width:24px;height:24px;border-radius:50%;background:var(--rosa-suave);display:grid;place-items:center}
+.chip-inicio .punto svg{width:14px;height:14px;fill:var(--rosa-fuerte)}
+.hero h1{font-size:clamp(2.25rem,6.6vw,4.6rem);font-weight:700}
+.hero h1 .resalte{position:relative;display:inline-block;color:var(--rosa-hondo)}
+.hero h1 .trazo{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.42em;overflow:visible}
+.hero h1 .trazo path{fill:none;stroke:var(--rosa-fuerte);stroke-width:7;stroke-linecap:round;opacity:.7}
+.hero h1 .w{display:inline-block}
+.hero-texto p{font-size:1.15rem;color:var(--marron-suave);margin-bottom:1.6rem;max-width:520px}
+.prueba{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;list-style:none}
+.prueba li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:999px;padding:7px 14px 7px 8px;font-size:.9rem;font-weight:700;color:var(--marron-suave);box-shadow:var(--sombra-suave)}
+.prueba li i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--menta)}
+.prueba li:nth-child(2) i{background:var(--mantequilla)}
+.prueba li svg{width:15px;height:15px;stroke:var(--marron);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
-/* Inicio + carrusel */
-#inicio{padding:20px 0 56px;background:linear-gradient(180deg,var(--crema),var(--rosa-suave))}
-.hero{display:grid;gap:28px}
-.carrusel{position:relative;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);aspect-ratio:4/5;background:var(--rosa-suave);touch-action:pan-y}
-.pista{display:flex;height:100%;transition:transform .6s var(--curva)}
+/* Pila de polaroids con el carrusel */
+.hero-fotos{position:relative;width:min(100%,460px);margin:0 auto;padding:10px 18px 26px}
+.polaroid{background:#fff;padding:12px 12px 52px;border-radius:18px;box-shadow:var(--sombra);position:relative}
+.polaroid.detras{position:absolute;inset:10px 18px 26px;z-index:0}
+.polaroid.detras.d1{transform:rotate(-8deg) translate(-6%,2%)}
+.polaroid.detras.d2{transform:rotate(7deg) translate(6%,1%)}
+.polaroid.detras img{width:100%;height:calc(100% - 0px);object-fit:cover;border-radius:10px;aspect-ratio:4/5}
+.polaroid.frente{z-index:2;transform:rotate(-2deg)}
+.cinta{position:absolute;top:-14px;left:50%;width:110px;height:30px;transform:translateX(-50%) rotate(-3deg);background:rgba(252,233,184,.85);border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.06);z-index:3}
+.polaroid .pie{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--titulos);font-weight:600;color:var(--marron-suave);font-size:1rem}
+.carrusel{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5;background:var(--rosa-suave);touch-action:pan-y}
+.pista{display:flex;height:100%;transition:transform .7s var(--curva)}
 .slide{flex:0 0 100%;height:100%}
 .slide img,.slide .ph{width:100%;height:100%;object-fit:cover}
-.flecha{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.85);color:var(--marron);font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.12)}
-.flecha.izq{left:12px}.flecha.der{right:12px}
-.puntos{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:7px}
-.puntos button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.6);cursor:pointer;padding:0;transition:width .3s var(--curva),background .3s var(--curva)}
-.puntos button.activo{background:#fff;width:24px;border-radius:6px}
-.hero-texto h1{font-size:clamp(1.8rem,2.6vw + 1rem,3.1rem);margin-bottom:1rem}
-.hero-texto p{font-size:1.1rem;color:var(--marron-suave);margin-bottom:1.6rem}
+.flecha{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.9);color:var(--marron);font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.14);transition:transform .3s var(--curva)}
+.flecha:hover{transform:translateY(-50%) scale(1.08)}
+.flecha.izq{left:10px}.flecha.der{right:10px}
+.puntos{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.puntos button{width:8px;height:8px;border-radius:50%;border:none;background:rgba(255,255,255,.6);cursor:pointer;padding:0;transition:width .4s var(--curva),background .3s var(--curva)}
+.puntos button.activo{background:#fff;width:22px;border-radius:6px}
+.sticker{position:absolute;z-index:4;background:#fff;border-radius:999px;padding:8px 14px;font-family:var(--titulos);font-weight:600;font-size:.92rem;box-shadow:var(--sombra);display:flex;align-items:center;gap:7px;white-space:nowrap}
+.sticker svg{width:18px;height:18px}
+.sticker.s1{top:14%;left:-6px;transform:rotate(-8deg);background:var(--mantequilla)}
+.sticker.s2{bottom:16%;right:-6px;transform:rotate(6deg);background:var(--menta)}
+.sticker.s3{top:-4px;right:8%;transform:rotate(10deg);background:var(--rosa);padding:10px}
+.sticker.s3 svg{width:26px;height:26px;fill:#fff}
 
-/* Novedades */
-#novedades{background:var(--crema)}
-.nov{display:grid;gap:24px;background:linear-gradient(135deg,var(--durazno),var(--rosa));border-radius:28px;padding:22px;box-shadow:var(--sombra);align-items:center}
-.nov-media{border-radius:18px;overflow:hidden;aspect-ratio:1/1}
+/* ============ CINTA DE OCASIONES ============ */
+.cinta-ocasiones{position:relative;z-index:3;background:var(--rosa-fuerte);color:#fff;transform:rotate(-2deg);margin:-28px -10px 0;padding:16px 0;overflow:hidden;box-shadow:0 14px 30px -16px rgba(201,80,111,.7)}
+.cinta-ocasiones.dos{background:var(--marron);transform:rotate(1.6deg);margin-top:-46px;z-index:2;opacity:.95}
+.marquesina{display:flex;width:max-content;animation:marquesina 32s linear infinite}
+.cinta-ocasiones.dos .marquesina{animation-direction:reverse;animation-duration:40s}
+.marquesina span{font-family:var(--titulos);font-weight:600;font-size:clamp(1.1rem,2.6vw,1.6rem);padding:0 18px;display:flex;align-items:center;gap:36px;white-space:nowrap}
+.marquesina svg{width:20px;height:20px;fill:currentColor;opacity:.85}
+@keyframes marquesina{to{transform:translateX(-50%)}}
+
+/* ============ NOVEDADES ============ */
+#novedades{background:var(--crema);padding-top:clamp(80px,10vw,130px)}
+.nov{position:relative;display:grid;gap:26px;background:var(--rosa-suave);border-radius:36px;padding:16px;align-items:center;overflow:hidden;box-shadow:var(--sombra-suave)}
+.nov::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--durazno);filter:blur(70px);opacity:.7;right:-140px;top:-160px}
+.nov > *{position:relative}
+.nov-media{border-radius:26px;overflow:hidden;aspect-ratio:4/4.4}
 .nov-media img,.nov-media video,.nov-media .ph{width:100%;height:100%;object-fit:cover}
-.etiqueta{display:inline-block;background:#fff;color:var(--rosa-fuerte);font-weight:700;font-size:.85rem;padding:5px 14px;border-radius:999px;margin-bottom:.8rem}
-.nov h2{margin-bottom:.5rem}
-.nov p{margin-bottom:1.4rem}
+.nov-cuerpo{padding:6px 12px 20px}
+.etiqueta{display:inline-flex;align-items:center;gap:6px;background:var(--marron);color:#fff;font-weight:800;font-size:.82rem;padding:7px 14px;border-radius:999px;margin-bottom:1rem;letter-spacing:.02em}
+.nov h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.7rem}
+.nov p{margin-bottom:1.6rem;font-size:1.08rem;color:var(--marron-suave)}
+.lazo{position:absolute;top:-6px;right:28px;width:64px;height:64px;z-index:2}
 
-/* Servicio: tarjetas */
+/* ============ SERVICIO ============ */
 #servicio{background:var(--blanco)}
-.tarjetas{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.tarjeta{background:#fff;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra)}
-.tarjeta .foto{aspect-ratio:1/1}
-.tarjeta .foto img,.tarjeta .foto.ph{width:100%;height:100%;object-fit:cover}
-.tarjeta h3{font-size:1.02rem;padding:12px 14px 14px;text-align:center}
+.tarjetas{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+.tarjeta{background:#fff;padding:10px 10px 0;border-radius:24px;box-shadow:var(--sombra-suave);transition:transform .6s var(--curva),box-shadow .6s var(--curva)}
+.tarjeta:nth-child(odd){transform:rotate(-1.6deg)}
+.tarjeta:nth-child(even){transform:rotate(1.6deg)}
+.tarjeta:hover{transform:rotate(0) translateY(-8px);box-shadow:var(--sombra)}
+.tarjeta .foto{aspect-ratio:4/5;border-radius:16px;overflow:hidden}
+.tarjeta .foto img,.tarjeta .foto .ph{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--curva)}
+.tarjeta:hover .foto img{transform:scale(1.06)}
+.tarjeta h3{font-size:1.05rem;padding:14px 6px 16px;text-align:center}
 
-/* Galería */
-.gal{padding:clamp(48px,7vw,90px) 0}
+/* ============ FRASE GRANDE ============ */
+#lema{background:var(--marron);color:#fff;padding:clamp(90px,14vw,170px) 0;overflow:hidden}
+#lema p{font-family:var(--titulos);font-weight:600;font-size:clamp(2rem,5.2vw,4.2rem);line-height:1.1;max-width:980px;margin:0 auto;text-align:center;text-wrap:balance}
+#lema .pal{display:inline-block;opacity:.18}
+#lema .pal.rosa{color:var(--rosa)}
+#lema .osito-lema{display:block;width:clamp(64px,9vw,96px);height:auto;aspect-ratio:10/9;margin:0 auto 26px;opacity:.95}
+
+/* ============ GALERÍA ============ */
+.gal{padding:clamp(70px,9vw,110px) 0}
 .gal:nth-of-type(odd){background:var(--crema)}
 .gal:nth-of-type(even){background:var(--rosa-suave)}
-.gal h2{font-size:clamp(1.6rem,4.5vw,2.2rem)}
-.grilla{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:24px}
-.grilla figure{aspect-ratio:1/1;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#fff}
-.grilla figure img,.grilla figure.ph{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--curva)}
-.grilla figure:hover img{transform:scale(1.04)}
+.gal-cab{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:32px}
+.gal-cab .num{font-family:var(--titulos);font-weight:700;font-size:.9rem;color:var(--rosa-hondo);background:#fff;border-radius:999px;padding:5px 14px;margin-bottom:12px;box-shadow:var(--sombra-suave)}
+.gal h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.5rem}
+.gal .lead{margin-bottom:0}
+.grilla{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-flow:dense;gap:10px;margin-bottom:30px}
+.grilla figure{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#fff;box-shadow:var(--sombra-suave)}
+.grilla figure.alta{grid-row:span 2;aspect-ratio:auto}
+.grilla figure img,.grilla figure .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--curva)}
+.grilla figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(62,42,34,.35));opacity:0;transition:opacity .4s var(--curva)}
+.grilla figure:hover img{transform:scale(1.07)}
+.grilla figure:hover::after{opacity:1}
 .grilla figure.oculta{display:none}
 .gal-acciones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 
-/* Visor de fotos */
-.visor{position:fixed;inset:0;background:rgba(40,25,20,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+/* Visor */
+.visor{position:fixed;inset:0;background:rgba(40,25,20,.94);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
 .visor.abierto{display:flex}
-.visor img{max-height:86vh;max-height:86dvh;max-width:100%;border-radius:12px}
-.visor .ph{width:min(80vw,500px);aspect-ratio:1/1;border-radius:12px}
-.visor button{position:absolute;background:rgba(255,255,255,.9);border:none;width:46px;height:46px;border-radius:50%;font-size:1.5rem;cursor:pointer;color:var(--marron)}
+.visor img{max-height:86vh;max-height:86dvh;max-width:100%;border-radius:16px}
+.visor .ph{width:min(80vw,500px);aspect-ratio:1/1;border-radius:16px}
+.visor button{position:absolute;background:rgba(255,255,255,.92);border:none;width:48px;height:48px;border-radius:50%;font-size:1.5rem;cursor:pointer;color:var(--marron)}
 .visor .cerrar{top:16px;right:16px}
 .visor .ant{left:12px;top:50%;transform:translateY(-50%)}
 .visor .sig{right:12px;top:50%;transform:translateY(-50%)}
 
-/* Cómo funciona */
-#como{background:var(--blanco)}
-.pasos{display:grid;gap:16px;counter-reset:paso;max-width:900px;margin:0 auto 2rem}
-.paso{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:var(--radio);padding:20px;box-shadow:var(--sombra)}
-.paso::before{counter-increment:paso;content:counter(paso);flex:none;width:44px;height:44px;border-radius:50%;background:var(--lila);font-family:var(--titulos);font-weight:700;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
-.paso p{padding-top:8px}
+/* ============ CÓMO FUNCIONA ============ */
+#como{background:var(--blanco);overflow:hidden}
+.camino{position:relative;max-width:1000px;margin:0 auto 2.6rem}
+.camino-linea{position:absolute;left:34px;top:30px;bottom:30px;width:4px;background:repeating-linear-gradient(180deg,var(--rosa) 0 6px,transparent 6px 14px);border-radius:4px}
+.camino-linea svg{width:100%;height:100%;overflow:visible}
+.camino-linea line{stroke:var(--rosa);stroke-width:4;stroke-dasharray:2 12;stroke-linecap:round}
+.camino-linea .progreso{position:absolute;inset:0;background:var(--rosa-fuerte);border-radius:4px;transform-origin:top;transform:scaleY(0)}
+.pasos{list-style:none;display:grid;gap:22px;position:relative}
+.paso{display:flex;gap:18px;align-items:flex-start;text-align:left}
+.paso .n{flex:none;width:72px;height:72px;border-radius:50%;background:#fff;box-shadow:var(--sombra-suave);display:grid;place-items:center;position:relative;z-index:1;border:3px solid var(--rosa-suave)}
+.paso .n svg{width:32px;height:32px;stroke:var(--rosa-hondo);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.paso .n b{position:absolute;top:-6px;right:-6px;width:26px;height:26px;border-radius:50%;background:var(--marron);color:#fff;font-family:var(--titulos);font-size:.85rem;display:grid;place-items:center}
+.paso .caja{background:#fff;border-radius:22px;padding:18px 20px;box-shadow:var(--sombra-suave);flex:1}
+.paso h3{font-size:1.2rem;margin-bottom:4px}
+.paso p{color:var(--marron-suave);font-size:1rem}
 
-/* Quiénes somos */
-#nosotros{background:var(--lila)}
-.nos{display:grid;gap:28px;align-items:center}
-.nos-foto{border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sombra)}
-.nos-foto img,.nos-foto.ph{width:100%;height:100%;object-fit:cover}
+/* ============ QUIÉNES SOMOS ============ */
+#nosotros{background:var(--lila);overflow:hidden}
+.nos{display:grid;gap:40px;align-items:center}
+.nos-foto{position:relative;max-width:460px;margin:0 auto;width:100%}
+.nos-foto .marco{border-radius:46% 54% 42% 58% / 52% 40% 60% 48%;overflow:hidden;aspect-ratio:1/1.05;box-shadow:var(--sombra);border:8px solid #fff}
+.nos-foto img,.nos-foto .ph{width:100%;height:100%;object-fit:cover}
+.nos-foto .sticker{bottom:6%;left:-4px;transform:rotate(-6deg);background:var(--mantequilla)}
+.nos h2{font-size:clamp(2.1rem,5vw,3.4rem);margin-bottom:1rem}
+.nos p{font-size:1.12rem;color:var(--marron)}
+.nos .firma{margin-top:1.4rem;font-family:var(--titulos);font-weight:600;color:var(--rosa-hondo);font-size:1.15rem}
 
-/* Redes y videos */
-#redes{background:var(--crema)}
-.videos{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 18px;margin:0 -16px 1.6rem;scrollbar-width:none}
+/* ============ VIDEOS ============ */
+#redes{background:var(--crema);overflow:hidden}
+.videos{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 18px 26px;margin:0 -18px 1.4rem;scrollbar-width:none}
 .videos::-webkit-scrollbar{display:none}
-.video{flex:0 0 72%;scroll-snap-align:center;position:relative;aspect-ratio:9/16;border-radius:var(--radio);overflow:hidden;background:var(--marron);box-shadow:var(--sombra)}
-.video img,.video video,.video .ph{width:100%;height:100%;object-fit:cover}
+.video{flex:0 0 68%;scroll-snap-align:center;position:relative;aspect-ratio:9/16;border-radius:38px;overflow:hidden;background:var(--marron);border:8px solid var(--marron);box-shadow:var(--sombra)}
+.video::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:34%;height:20px;background:var(--marron);border-radius:12px;z-index:3}
+.video img,.video video,.video .ph{width:100%;height:100%;object-fit:cover;border-radius:30px}
 .video video{object-fit:contain;background:#000}
-.play{position:absolute;inset:0;margin:auto;width:70px;height:70px;border-radius:50%;border:none;background:rgba(255,255,255,.92);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
-.play::after{content:"";border-left:22px solid var(--rosa-fuerte);border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px}
+.play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:none;background:rgba(255,255,255,.95);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:transform .4s var(--curva);z-index:2}
+.play::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:3px solid rgba(255,255,255,.7);animation:pulso 2.2s var(--curva) infinite}
+@keyframes pulso{from{transform:scale(.85);opacity:1}to{transform:scale(1.35);opacity:0}}
+.play:hover{transform:scale(1.08)}
+.play::after{content:"";border-left:24px solid var(--rosa-fuerte);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
 .redes-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.btn-red{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--marron);color:#fff;font-weight:700;padding:12px 22px;border-radius:999px}
+.btn-red{display:inline-flex;align-items:center;gap:9px;text-decoration:none;background:var(--marron);color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;transition:transform .4s var(--curva),background .3s var(--curva)}
+.btn-red:hover{background:#5d4135;transform:translateY(-2px)}
+.btn-red:active{transform:scale(.97)}
 .btn-red svg{width:20px;height:20px;fill:currentColor}
 
-/* Contacto */
-#contacto{background:linear-gradient(135deg,var(--rosa),var(--durazno))}
-.contacto-caja{background:#fff;border-radius:28px;padding:36px 22px;text-align:center;box-shadow:var(--sombra);max-width:720px;margin:auto}
-.datos{list-style:none;margin:1.6rem 0 0;display:grid;gap:8px;color:var(--marron-suave)}
-.datos a{font-weight:700;color:var(--marron)}
+/* ============ PREGUNTAS ============ */
+#preguntas{background:var(--blanco)}
+.faq{max-width:800px;margin:0 auto;display:grid;gap:12px;text-align:left}
+.faq details{background:#fff;border-radius:22px;box-shadow:var(--sombra-suave);transition:background .3s var(--curva)}
+.faq details[open]{background:var(--rosa-suave)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 64px 20px 22px;font-family:var(--titulos);font-weight:600;font-size:1.1rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;background:var(--rosa-suave);color:var(--rosa-hondo);display:grid;place-items:center;font-size:1.4rem;line-height:1;transition:transform .5s var(--curva),background .3s var(--curva)}
+.faq details[open] summary::after{transform:rotate(45deg);background:#fff}
+.faq details p{padding:0 22px 22px;color:var(--marron-suave)}
+
+/* ============ CONTACTO ============ */
+#contacto{background:var(--crema);padding-top:clamp(100px,12vw,150px)}
+.oso-caja{position:relative;max-width:820px;margin:0 auto}
+.oreja{position:absolute;top:-46px;width:110px;height:110px;border-radius:50%;background:var(--rosa-fuerte);z-index:0}
+.oreja::after{content:"";position:absolute;inset:24px;border-radius:50%;background:var(--rosa)}
+.oreja.izq{left:8%}.oreja.der{right:8%}
+.contacto-caja{position:relative;z-index:1;background:var(--rosa-fuerte);color:#fff;border-radius:44px;padding:56px 24px 44px;text-align:center;box-shadow:0 30px 60px -28px rgba(201,80,111,.8);overflow:hidden}
+.contacto-caja::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.12);top:-120px;left:-80px}
+.contacto-caja > *{position:relative}
+.contacto-caja h2{font-size:clamp(2.2rem,6vw,3.8rem);margin-bottom:.6rem}
+.contacto-caja .lead{color:rgba(255,255,255,.9);margin-bottom:1.8rem}
+.contacto-caja .btn-wa{font-size:1.15rem;padding:18px 30px;background:#fff;color:var(--wa-osc)}
+.contacto-caja .btn-wa:hover{background:#F2FFF6}
+.datos{list-style:none;margin:2rem 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.datos li{background:rgba(255,255,255,.16);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.95rem}
+.datos a{color:#fff}
 
 /* Pie */
-footer{background:var(--marron);color:#F5E6DE;padding:40px 0 100px;text-align:center}
-footer .logo{width:64px;height:64px;margin:0 auto 12px}
-.iconos{display:flex;justify-content:center;gap:14px;margin:16px 0}
-.iconos a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center}
+footer{background:var(--marron);color:#F5E6DE;padding:56px 0 110px;text-align:center;position:relative}
+footer .logo{width:72px;height:72px;margin:0 auto 12px}
+.iconos{display:flex;justify-content:center;gap:12px;margin:18px 0}
+.iconos a{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;transition:background .3s var(--curva),transform .4s var(--curva)}
+.iconos a:hover{background:var(--rosa-fuerte);transform:translateY(-3px)}
 .iconos svg{width:20px;height:20px;fill:#fff}
 footer small{opacity:.7}
 
 /* WhatsApp flotante */
-.wa-flotante{transition:opacity .3s var(--curva),transform .5s var(--curva);position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(31,177,85,.45);animation:latido 2.6s infinite}
-.wa-flotante svg{width:34px;height:34px;fill:#fff}
-.wa-flotante.oculto{opacity:0;pointer-events:none;transform:scale(.6);animation:none}
-@media (max-width:759px){.wa-flotante{width:56px;height:56px;right:14px;bottom:14px}.wa-flotante svg{width:30px;height:30px}}
-@keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-@media (prefers-reduced-motion:reduce){.wa-flotante{animation:none}.pista{transition:none}}
+.wa-flotante{position:fixed;right:16px;bottom:16px;z-index:95;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(31,177,85,.5);transition:opacity .4s var(--curva),transform .5s var(--curva)}
+.wa-flotante::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);animation:pulso 2.4s var(--curva) infinite;z-index:-1}
+.wa-flotante svg{width:32px;height:32px;fill:#fff}
+.wa-flotante.oculto{opacity:0;pointer-events:none;transform:scale(.5)}
 
-/* Celulares pequeños (iPhone SE, Android chicos) */
+/* Estado inicial para animaciones (solo si hay JS y movimiento permitido) */
+.js-anim [data-anim]{opacity:0}
+
+/* ============ RESPONSIVE ============ */
 @media (max-width:359px){
   body{font-size:16px}
-  .marca span{font-size:.95rem}
-  .btn-wa{padding:13px 20px;font-size:1rem}
-  .tarjeta h3{font-size:.92rem;padding:10px}
-  .grilla{gap:8px}
+  .marca span{font-size:.9rem}
+  .btn-wa{padding:14px 20px;font-size:1rem}
+  .sticker{font-size:.8rem;padding:6px 10px}
+  .tarjeta h3{font-size:.92rem}
 }
-/* Celular acostado */
 @media (orientation:landscape) and (max-height:520px){
-  .hero{grid-template-columns:1fr 1fr;align-items:center}
-  .carrusel{aspect-ratio:auto;height:78vh;height:78dvh}
-  .hero-texto h1{font-size:1.6rem}
-  .video{flex-basis:30%}
+  #inicio{min-height:auto;padding-top:96px}
+  .hero{grid-template-columns:1fr 1fr;grid-template-areas:"titulo fotos" "texto fotos";align-items:center}
+  .hero-fotos{width:min(100%,300px)}
 }
-/* Tablets */
 @media (min-width:760px){
-  nav ul{display:none}
+  .barra{padding:0 10px 0 12px}
   .barra .btn-wa .txt{display:inline}
-  .hero{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
-  .hero-texto{order:-1}
-  .carrusel{max-height:calc(100dvh - 120px)}
-  .nov{grid-template-columns:1fr 1.1fr;padding:28px;gap:32px}
-  .tarjetas{grid-template-columns:repeat(2,1fr);gap:18px}
+  .hero{grid-template-columns:1.1fr 1fr;grid-template-areas:"titulo fotos" "texto fotos";column-gap:48px;row-gap:0;align-items:center}
+  .hero-titulo{align-self:end}
+  .hero-texto{align-self:start;padding-top:22px}
+  .hero-fotos{width:min(100%,440px)}
+  .cinta-ocasiones{padding:20px 0}
+  .nov{grid-template-columns:1fr 1.05fr;padding:22px;gap:40px}
+  .nov-cuerpo{padding:10px 26px 10px 0}
+  .tarjetas{gap:22px}
   .grilla{grid-template-columns:repeat(3,1fr);gap:14px}
-  .nos{grid-template-columns:1fr 1.2fr;gap:44px}
-  .videos{overflow:visible;margin:0 auto 2rem;padding:0;justify-content:center;max-width:900px}
+  .nos{grid-template-columns:1fr 1.1fr;gap:64px}
+  .videos{overflow:visible;margin:0 auto 2.4rem;padding:0;justify-content:center;max-width:920px;gap:26px}
   .video{flex:1 1 0}
-  .pasos{grid-template-columns:repeat(2,1fr)}
-  .contacto-caja{padding:48px}
+  .video:nth-child(2){margin-top:-26px;margin-bottom:26px}
+  .contacto-caja{padding:72px 56px 56px}
+  .pasos{grid-template-columns:repeat(2,1fr);gap:26px}
+  .camino-linea{display:none}
+  .paso{flex-direction:column;align-items:center;text-align:center}
+  .paso .caja{width:100%}
 }
-/* Laptops y computadoras */
 @media (min-width:1024px){
   nav ul{display:flex}
-  .hero{grid-template-columns:1.05fr 1fr;gap:56px}
-  .tarjetas{grid-template-columns:repeat(4,1fr);gap:20px}
+  .menu-btn,.panel{display:none}
+  .tarjetas{grid-template-columns:repeat(4,1fr)}
   .grilla{grid-template-columns:repeat(4,1fr);gap:16px}
-  .nos{gap:56px}
+  .pasos{grid-template-columns:repeat(4,1fr)}
+  .camino-linea{display:block;left:12%;right:12%;top:34px;bottom:auto;width:auto;height:4px;background:repeating-linear-gradient(90deg,var(--rosa) 0 6px,transparent 6px 14px)}
+  .camino-linea .progreso{transform-origin:left;transform:scaleX(0)}
 }
-/* Monitores grandes */
 @media (min-width:1440px){
   body{font-size:18px}
-  .contenedor{width:min(1320px,100% - 64px)}
-  .videos{max-width:1000px}
+  .contenedor{width:min(1300px,100% - 64px)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js-anim [data-anim]{opacity:1!important}
+  #lema .pal{opacity:1}
+  .corazones{display:none}
 }
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Ositos Amorosos Cuenca", "url": "https://imouraad.github.io/ositos-amorosos-cuenca/", "image": "https://imouraad.github.io/ositos-amorosos-cuenca/img/carrusel/01.webp", "telephone": "+593983774115", "areaServed": "Cuenca, Ecuador", "address": {"@type": "PostalAddress", "addressLocality": "Cuenca", "addressCountry": "EC"}, "sameAs": ["https://www.tiktok.com/@ositos_amorosos_cuenca", "https://www.facebook.com/profile.php?id=100094593905218"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿En qué zonas hacen entregas?", "acceptedAnswer": {"@type": "Answer", "text": "Atendemos en Cuenca. Si la dirección está fuera de la ciudad, escríbenos y lo revisamos contigo."}}, {"@type": "Question", "name": "¿Cuánto cuesta una sorpresa?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto."}}, {"@type": "Question", "name": "¿Con cuánto tiempo debo reservar?", "acceptedAnswer": {"@type": "Answer", "text": "Mientras antes, mejor, sobre todo en fechas como San Valentín o Navidad. Mándanos la fecha y la hora y te confirmamos si hay disponibilidad."}}, {"@type": "Question", "name": "¿Puedo elegir el osito?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Por WhatsApp te mostramos las temáticas disponibles y eliges la que más le guste a esa persona."}}, {"@type": "Question", "name": "¿Qué puedo enviar con el osito?", "acceptedAnswer": {"@type": "Answer", "text": "Flores, arreglos, peluches u otro detalle que tengas en mente."}}, {"@type": "Question", "name": "¿Graban el momento de la entrega?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Grabamos la entrega para que veas su reacción y la guardes de recuerdo."}}, {"@type": "Question", "name": "¿La entrega siempre la hacen los ositos?", "acceptedAnswer": {"@type": "Answer", "text": "Según el pedido, la entrega la hacen los ositos o una persona de nuestro equipo."}}]}]</script>
+<script>
+// Activa estados iniciales de animación solo si el visitante permite movimiento
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
+</script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-<header>
-  <div class="contenedor barra">
+<header id="cabecera">
+  <div class="barra">
     <a href="#inicio" class="marca"><img class="logo" data-src="img/logo.webp" alt="Logo Ositos Amorosos Cuenca"><span>Ositos Amorosos<br>Cuenca</span></a>
-    <nav><ul>
+    <nav aria-label="Principal"><ul>
       <li><a href="#servicio">Servicio</a></li>
+      <li><a href="#ositos">Galería</a></li>
       <li><a href="#como">Cómo funciona</a></li>
       <li><a href="#nosotros">Nosotros</a></li>
       <li><a href="#preguntas">Preguntas</a></li>
-      <li><a href="#contacto">Contacto</a></li>
     </ul></nav>
     <div class="acciones-barra">
-      <a class="btn-wa" data-wa="Hola, quiero información sobre las sorpresas con ositos" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg><span class="txt">Reservar</span></a>
+      <a class="btn-wa" data-wa="Hola, quiero información sobre las sorpresas con ositos" aria-label="Reservar por WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg><span class="txt">Reservar</span></a>
       <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -309,32 +405,51 @@ footer small{opacity:.7}
 
 <main id="contenido">
 <!-- 3.1 INICIO -->
-<section id="inicio" class="deco">
+<section id="inicio">
+  <div class="manchas" aria-hidden="true"><i class="mancha m1"></i><i class="mancha m2"></i><i class="mancha m3"></i></div>
+  <div class="corazones" aria-hidden="true"></div>
   <div class="contenedor hero">
-    <div class="carrusel" id="carrusel" aria-roledescription="carrusel">
-      <div class="pista"></div>
-      <button class="flecha izq" aria-label="Foto anterior">&#8249;</button>
-      <button class="flecha der" aria-label="Foto siguiente">&#8250;</button>
-      <div class="puntos"></div>
+    <div class="hero-titulo">
+      <span class="chip-inicio" data-anim><span class="punto"><svg viewBox="0 0 24 24"><use href="#ico-corazon"/></svg></span>Sorpresas con ositos en Cuenca</span>
+      <h1 id="titular">Sorprende a quien quieres con un <span class="resalte">osito<svg class="trazo" viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 20 C 50 6, 120 6, 196 16"/></svg></span> que le lleva flores y un recuerdo para toda la vida</h1>
+    </div>
+    <div class="hero-fotos" data-anim>
+      <div class="polaroid detras d1" aria-hidden="true"><img src="img/carrusel/mini/03.webp" alt="" loading="lazy"></div>
+      <div class="polaroid detras d2" aria-hidden="true"><img src="img/carrusel/mini/05.webp" alt="" loading="lazy"></div>
+      <div class="polaroid frente">
+        <span class="cinta" aria-hidden="true"></span>
+        <div class="carrusel" id="carrusel" aria-roledescription="carrusel" aria-label="Fotos de sorpresas reales">
+          <div class="pista"></div>
+          <button class="flecha izq" aria-label="Foto anterior">&#8249;</button>
+          <button class="flecha der" aria-label="Foto siguiente">&#8250;</button>
+          <div class="puntos"></div>
+        </div>
+        <span class="pie">Sorpresas reales en Cuenca</span>
+      </div>
+      <span class="sticker s1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Con música</span>
+      <span class="sticker s2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m23 7-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>Video del momento</span>
+      <span class="sticker s3" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ico-corazon"/></svg></span>
     </div>
     <div class="hero-texto">
-      <h1>Sorprende a quien quieres con un osito que le lleva flores y un recuerdo para toda la vida</h1>
-      <p>En Cuenca, nuestros ositos entregan flores y regalos con música, cariño y video del momento.</p>
-      <a class="btn-wa" data-wa="Hola, quiero sorprender a alguien con los ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Quiero sorprender a alguien</a>
-      <ul class="prueba">
-        <li>Entregas en Cuenca</li>
-        <li>Grabamos su reacción</li>
+      <p data-anim>En Cuenca, nuestros ositos entregan flores y regalos con música, cariño y video del momento.</p>
+      <a class="btn-wa" data-anim data-wa="Hola, quiero sorprender a alguien con los ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Quiero sorprender a alguien</a>
+      <ul class="prueba" data-anim>
+        <li><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i>Entregas en Cuenca</li>
+        <li><i><svg viewBox="0 0 24 24"><path d="m23 7-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></i>Grabamos su reacción</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- 3.2 NOVEDADES (se llena desde la configuración) -->
+<div class="cinta-ocasiones" aria-hidden="true"><div class="marquesina" data-marquesina="Cumpleaños|Aniversarios|Declaraciones|Propuestas|San Valentín|Navidad|Día de la Madre"></div></div>
+<div class="cinta-ocasiones dos" aria-hidden="true"><div class="marquesina" data-marquesina="Flores|Peluches|Arreglos|Globos|Música|Video del momento"></div></div>
+
+<!-- 3.2 NOVEDADES -->
 <section id="novedades" hidden>
   <div class="contenedor">
-    <div class="nov">
+    <div class="nov" data-anim>
       <div class="nov-media"></div>
-      <div>
+      <div class="nov-cuerpo">
         <span class="etiqueta" hidden></span>
         <h2></h2>
         <p></p>
@@ -344,11 +459,12 @@ footer small{opacity:.7}
   </div>
 </section>
 
-<!-- 3.3 NUESTRO SERVICIO -->
+<!-- 3.3 SERVICIO -->
 <section id="servicio">
   <div class="contenedor centro">
-    <h2 class="corazon">Una sorpresa que se vive y se recuerda</h2>
-    <p class="lead">Elige a tu osito, el obsequio que quieres entregar y el momento. Nosotros nos encargamos de llegar a tiempo, entregar con cariño y grabar la reacción.</p>
+    <span class="etiqueta-sec" data-anim><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Nuestro servicio</span>
+    <h2 class="grande" data-anim>Una sorpresa que se vive y se <em>recuerda</em></h2>
+    <p class="lead" data-anim>Elige a tu osito, el obsequio que quieres entregar y el momento. Nosotros nos encargamos de llegar a tiempo, entregar con cariño y grabar la reacción.</p>
     <div class="tarjetas" id="tarjetas"></div>
   </div>
 </section>
@@ -356,6 +472,7 @@ footer small{opacity:.7}
 <!-- Frase grande -->
 <section id="lema" aria-label="Lo que hacemos">
   <div class="contenedor">
+    <svg class="osito-lema" viewBox="0 0 100 90" aria-hidden="true"><use href="#ico-osito"/></svg>
     <p data-lema>Tú eliges a quién sorprender. Nosotros llegamos con el osito, las flores y la cámara lista para su *reacción.*</p>
   </div>
 </section>
@@ -363,27 +480,36 @@ footer small{opacity:.7}
 <div id="galeria"></div>
 
 <!-- 3.4 CÓMO FUNCIONA -->
-<section id="como" class="deco">
+<section id="como">
   <div class="contenedor centro">
-    <h2 class="corazon">Cómo funciona</h2>
-    <p class="lead">Reservar es fácil y todo se coordina por WhatsApp.</p>
-    <div class="pasos" style="text-align:left">
-      <div class="paso"><p>Escríbenos por WhatsApp y elige la temática del osito disponible.</p></div>
-      <div class="paso"><p>Elige el obsequio que quieres entregar (flores, regalo u otro detalle).</p></div>
-      <div class="paso"><p>Danos la dirección de la persona y la fecha y hora a la que quieres que lleguen los ositos.</p></div>
-      <div class="paso"><p>El osito llega, entrega la sorpresa y grabamos el momento.</p></div>
+    <span class="etiqueta-sec" data-anim><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Paso a paso</span>
+    <h2 class="grande" data-anim>Cómo <em>funciona</em></h2>
+    <p class="lead" data-anim>Reservar es fácil y todo se coordina por WhatsApp.</p>
+    <div class="camino">
+      <div class="camino-linea" aria-hidden="true"><div class="progreso"></div></div>
+      <ol class="pasos">
+        <li class="paso"><span class="n"><b>1</b><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg></span><div class="caja"><h3>Escríbenos</h3><p>Escríbenos por WhatsApp y elige la temática del osito disponible.</p></div></li>
+        <li class="paso"><span class="n"><b>2</b><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 3 5 6 7 7.5 12 8 12 8zm0 0s2-5 4.5-5S19 6 17 7.5 12 8 12 8z"/></svg></span><div class="caja"><h3>Elige el obsequio</h3><p>Elige el obsequio que quieres entregar (flores, regalo u otro detalle).</p></div></li>
+        <li class="paso"><span class="n"><b>3</b><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div class="caja"><h3>Dinos dónde y cuándo</h3><p>Danos la dirección de la persona y la fecha y hora a la que quieres que lleguen los ositos.</p></div></li>
+        <li class="paso"><span class="n"><b>4</b><svg viewBox="0 0 24 24"><path d="m23 7-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span><div class="caja"><h3>Llega la sorpresa</h3><p>El osito llega, entrega la sorpresa y grabamos el momento.</p></div></li>
+      </ol>
     </div>
-    <a class="btn-wa" data-wa="Hola, quiero reservar una sorpresa con ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Empezar mi reserva</a>
+    <a class="btn-wa" data-anim data-wa="Hola, quiero reservar una sorpresa con ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Empezar mi reserva</a>
   </div>
 </section>
 
 <!-- 3.5 QUIÉNES SOMOS -->
 <section id="nosotros">
   <div class="contenedor nos">
-    <div class="nos-foto"><img data-src="img/nosotros/equipo.jpg" data-modo="auto" data-sizes="(min-width:760px) 45vw, 100vw" alt="El equipo de Ositos Amorosos Cuenca"></div>
+    <div class="nos-foto" data-anim>
+      <div class="marco"><img data-src="img/nosotros/equipo.jpg" data-modo="auto" data-sizes="(min-width:760px) 45vw, 100vw" alt="El equipo de Ositos Amorosos Cuenca"></div>
+      <span class="sticker"><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Hecho con cariño</span>
+    </div>
     <div>
-      <h2>Quiénes somos</h2>
-      <p>Somos Ositos Amorosos Cuenca: ositos que llevan flores, regalos y cariño a quien tú elijas. Nos encanta ser parte de ese momento especial y dejarlo grabado para que lo recuerdes siempre.</p>
+      <span class="etiqueta-sec" data-anim><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Nosotros</span>
+      <h2 data-anim>Quiénes somos</h2>
+      <p data-anim>Somos Ositos Amorosos Cuenca: ositos que llevan flores, regalos y cariño a quien tú elijas. Nos encanta ser parte de ese momento especial y dejarlo grabado para que lo recuerdes siempre.</p>
+      <p class="firma" data-anim>El equipo de Ositos Amorosos</p>
     </div>
   </div>
 </section>
@@ -391,10 +517,11 @@ footer small{opacity:.7}
 <!-- 3.6 REDES -->
 <section id="redes">
   <div class="contenedor centro">
-    <h2 class="corazon">Míranos en acción</h2>
-    <p class="lead">Miles de personas ya siguen nuestras sorpresas en Facebook y TikTok. Mira cómo reaccionan.</p>
+    <span class="etiqueta-sec" data-anim><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Entregas reales</span>
+    <h2 class="grande" data-anim>Míranos en <em>acción</em></h2>
+    <p class="lead" data-anim>Miles de personas ya siguen nuestras sorpresas en Facebook y TikTok. Mira cómo reaccionan.</p>
     <div class="videos" id="videos"></div>
-    <div class="redes-btns">
+    <div class="redes-btns" data-anim>
       <a class="btn-red" href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ico-tt"/></svg>Síguenos en TikTok</a>
       <a class="btn-red" href="https://www.facebook.com/profile.php?id=100094593905218" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ico-fb"/></svg>Síguenos en Facebook</a>
     </div>
@@ -404,8 +531,9 @@ footer small{opacity:.7}
 <!-- PREGUNTAS FRECUENTES -->
 <section id="preguntas">
   <div class="contenedor centro">
-    <h2 class="corazon">Preguntas frecuentes</h2>
-    <p class="lead">Lo que más nos preguntan antes de reservar.</p>
+    <span class="etiqueta-sec" data-anim><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Dudas</span>
+    <h2 class="grande" data-anim>Preguntas <em>frecuentes</em></h2>
+    <p class="lead" data-anim>Lo que más nos preguntan antes de reservar.</p>
     <div class="faq">
       <details><summary>¿En qué zonas hacen entregas?</summary><p>Atendemos en Cuenca. Si la dirección está fuera de la ciudad, escríbenos y lo revisamos contigo.</p></details>
       <details><summary>¿Cuánto cuesta una sorpresa?</summary><p>Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto.</p></details>
@@ -421,15 +549,18 @@ footer small{opacity:.7}
 <!-- 3.7 CONTACTO -->
 <section id="contacto">
   <div class="contenedor">
-    <div class="contacto-caja">
-      <h2>Reserva tu sorpresa</h2>
-      <p class="lead" style="margin-bottom:1.6rem">Escríbenos por WhatsApp y dinos para quién es y para cuándo.</p>
-      <a class="btn-wa" data-wa="Hola, quiero reservar una sorpresa. Es para..."><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Escribir al 098 377 4115</a>
-      <ul class="datos">
-        <li>Zona de servicio: Cuenca</li>
-        <li>TikTok: <a href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener">@ositos_amorosos_cuenca</a></li>
-        <li>Facebook: <a href="https://www.facebook.com/profile.php?id=100094593905218" target="_blank" rel="noopener">Ositos Amorosos Cuenca</a></li>
-      </ul>
+    <div class="oso-caja" data-anim>
+      <span class="oreja izq" aria-hidden="true"></span><span class="oreja der" aria-hidden="true"></span>
+      <div class="contacto-caja">
+        <h2>Reserva tu sorpresa</h2>
+        <p class="lead">Escríbenos por WhatsApp y dinos para quién es y para cuándo.</p>
+        <a class="btn-wa" data-wa="Hola, quiero reservar una sorpresa. Es para..."><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Escribir al 098 377 4115</a>
+        <ul class="datos">
+          <li>Zona de servicio: Cuenca</li>
+          <li>TikTok: <a href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener">@ositos_amorosos_cuenca</a></li>
+          <li>Facebook: <a href="https://www.facebook.com/profile.php?id=100094593905218" target="_blank" rel="noopener">Ositos Amorosos Cuenca</a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -437,7 +568,7 @@ footer small{opacity:.7}
 
 <footer>
   <img class="logo" data-src="img/logo.webp" alt="Logo Ositos Amorosos Cuenca">
-  <strong style="font-family:var(--titulos);font-size:1.2rem">Ositos Amorosos Cuenca</strong>
+  <strong style="font-family:var(--titulos);font-size:1.25rem">Ositos Amorosos Cuenca</strong>
   <div class="iconos">
     <a href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><use href="#ico-tt"/></svg></a>
     <a href="https://www.facebook.com/profile.php?id=100094593905218" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><use href="#ico-fb"/></svg></a>
@@ -446,9 +577,9 @@ footer small{opacity:.7}
   <small>Cuenca, Ecuador · <span id="anio"></span></small>
 </footer>
 
-<a class="wa-flotante" data-wa="Hola, quiero información sobre las sorpresas con ositos" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg></a>
+<a class="wa-flotante oculto" data-wa="Hola, quiero información sobre las sorpresas con ositos" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg></a>
 
-<div class="visor" id="visor" role="dialog" aria-modal="true">
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Foto ampliada">
   <button class="cerrar" aria-label="Cerrar">&times;</button>
   <button class="ant" aria-label="Anterior">&#8249;</button>
   <div class="visor-cont"></div>
@@ -460,8 +591,12 @@ footer small{opacity:.7}
   <symbol id="ico-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.1-1.7-1.7-3.8-1.7-5.9C5.2 9.9 10 5.2 16 5.2s10.8 4.7 10.8 10.6S22 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2.7 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></symbol>
   <symbol id="ico-tt" viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2-2.8V9.4a6.3 6.3 0 1 0 5.4 6.3V8.8a8.2 8.2 0 0 0 3.8 1.2z"/></symbol>
   <symbol id="ico-fb" viewBox="0 0 24 24"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.6 2 14.4 2 11.9 2 10.2 3.5 10.2 6.3v2.2H7.5v3.7h2.7V22H14v-9.8h2.7l.4-3.7z"/></symbol>
+  <symbol id="ico-corazon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+  <symbol id="ico-osito" viewBox="0 0 100 90"><circle cx="22" cy="20" r="16" fill="#F6BFCD"/><circle cx="22" cy="20" r="8" fill="#E5708F"/><circle cx="78" cy="20" r="16" fill="#F6BFCD"/><circle cx="78" cy="20" r="8" fill="#E5708F"/><ellipse cx="50" cy="52" rx="38" ry="35" fill="#F6BFCD"/><ellipse cx="50" cy="64" rx="16" ry="12" fill="#FFF4EC"/><circle cx="36" cy="48" r="4.5" fill="#3E2A22"/><circle cx="64" cy="48" r="4.5" fill="#3E2A22"/><path d="M45 60c2-2.4 8-2.4 10 0-1 2.6-3 4-5 4s-4-1.4-5-4z" fill="#3E2A22"/><circle cx="27" cy="60" r="5" fill="#E5708F" opacity=".5"/><circle cx="73" cy="60" r="5" fill="#E5708F" opacity=".5"/></symbol>
 </svg>
 
+<script src="js/gsap.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
 <script>
 /* =========================================================
    CONFIGURACIÓN: todo lo editable de la página está aquí.
@@ -518,12 +653,11 @@ const CONFIG = {
 
 /* ================= Lógica (no hace falta tocar) ================= */
 const $ = (s,c=document)=>c.querySelector(s);
+const $$ = (s,c=document)=>[...c.querySelectorAll(s)];
 const waURL = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg||"Hola")}`;
+const sinMovimiento = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Imagen con respaldo: si el archivo no existe aún, muestra un recuadro rosa con su nombre
-// Imágenes: cada foto existe en dos tamaños WebP: mini (640px) y completa.
-// modo "mini" para cuadrículas, "full" para el visor, "auto" deja que el navegador elija, "orig" usa la ruta tal cual.
-// Si la versión WebP no existe todavía (foto nueva sin optimizar), usa el archivo original; si tampoco existe, muestra un recuadro.
+// Imágenes en dos tamaños WebP (mini 640px y completa). Si falta el WebP usa el original; si falta todo, muestra un recuadro.
 function rutas(src){ const b=src.replace(/\.(jpe?g|png|webp)$/i,""); const i=b.lastIndexOf("/"); return {mini:`${b.slice(0,i)}/mini/${b.slice(i+1)}.webp`, full:`${b}.webp`}; }
 function img(src, alt, etiqueta, modo="mini", sizes){
   const el=document.createElement("img"), r=rutas(src);
@@ -537,11 +671,27 @@ function img(src, alt, etiqueta, modo="mini", sizes){
     const d=document.createElement("div"); d.className="ph "+(el.className||""); d.textContent=etiqueta||src.split("/").slice(-2).join("/"); el.replaceWith(d); };
   return el;
 }
-document.querySelectorAll("img[data-src]").forEach(e=>{
+$$("img[data-src]").forEach(e=>{
   const n=img(e.dataset.src, e.alt, e.classList.contains("logo")?"logo":null, e.dataset.modo||"orig", e.dataset.sizes);
   n.className=e.className; if(e.classList.contains("logo")){n.loading="eager"; n.width=n.height=46;} e.replaceWith(n);
 });
-function enlazarWA(){document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waURL(a.dataset.wa);a.target="_blank";a.rel="noopener"})}
+
+// Corazones que suben en el inicio
+(function(){
+  const c=$(".corazones"); if(!c||sinMovimiento) return;
+  const colores=["var(--rosa-fuerte)","var(--rosa)","var(--durazno)","var(--lila)"];
+  for(let i=0;i<14;i++){
+    const s=document.createElement("span");
+    s.style.cssText=`left:${Math.random()*100}%;--t:${12+Math.random()*20}px;--d:${10+Math.random()*10}s;--r:${-Math.random()*20}s;--x:${(Math.random()-.5)*120}px;--c:${colores[i%4]}`;
+    s.innerHTML='<svg viewBox="0 0 24 24"><use href="#ico-corazon"/></svg>'; c.appendChild(s);
+  }
+})();
+
+// Cintas de ocasiones (se duplican para que el movimiento sea continuo)
+$$("[data-marquesina]").forEach(m=>{
+  const items=m.dataset.marquesina.split("|").map(t=>`${t}<svg viewBox="0 0 24 24"><use href="#ico-corazon"/></svg>`).join("");
+  m.innerHTML=`<span>${items}</span><span>${items}</span>`;
+});
 
 // Carrusel
 (function(){
@@ -549,7 +699,7 @@ function enlazarWA(){document.querySelectorAll("[data-wa]").forEach(a=>{a.href=w
   const fotos=CONFIG.carrusel; let i=0, timer;
   fotos.forEach((f,k)=>{
     const s=document.createElement("div"); s.className="slide";
-    const im=img("img/carrusel/"+f,"Sorpresa de Ositos Amorosos "+(k+1),"carrusel/"+f,"auto","(min-width:760px) 50vw, 100vw"); if(k===0){ im.loading="eager"; im.fetchPriority="high"; }
+    const im=img("img/carrusel/"+f,"Sorpresa de Ositos Amorosos "+(k+1),"carrusel/"+f,"auto","(min-width:760px) 40vw, 90vw"); if(k===0){ im.loading="eager"; im.fetchPriority="high"; }
     s.appendChild(im); pista.appendChild(s);
     const b=document.createElement("button"); b.setAttribute("aria-label","Ir a la foto "+(k+1)); b.onclick=()=>ir(k,true); puntos.appendChild(b);
   });
@@ -577,7 +727,7 @@ function enlazarWA(){document.querySelectorAll("[data-wa]").forEach(a=>{a.href=w
 
 // Tarjetas
 CONFIG.tarjetas.forEach(t=>{
-  const d=document.createElement("div"); d.className="tarjeta";
+  const d=document.createElement("div"); d.className="tarjeta"; d.dataset.lote="";
   const f=document.createElement("div"); f.className="foto"; f.appendChild(img(t.foto,t.titulo,t.titulo));
   const h=document.createElement("h3"); h.textContent=t.titulo; d.append(f,h); $("#tarjetas").appendChild(d);
 });
@@ -585,7 +735,7 @@ CONFIG.tarjetas.forEach(t=>{
 // Galería + visor
 const visor=$("#visor"); let lista=[], pos=0;
 function mostrar(){ const cont=$(".visor-cont",visor); cont.innerHTML=""; const im=img(lista[pos].src,lista[pos].alt,null,"full"); im.loading="eager"; cont.appendChild(im); }
-function abrir(l,k){ lista=l; pos=k; mostrar(); visor.classList.add("abierto"); document.body.style.overflow="hidden"; }
+function abrir(l,k){ lista=l; pos=k; mostrar(); visor.classList.add("abierto"); document.body.style.overflow="hidden"; $(".cerrar",visor).focus(); }
 function cerrar(){ visor.classList.remove("abierto"); document.body.style.overflow=""; }
 $(".cerrar",visor).onclick=cerrar; visor.onclick=e=>{if(e.target===visor)cerrar()};
 $(".ant",visor).onclick=()=>{pos=(pos-1+lista.length)%lista.length;mostrar()};
@@ -594,70 +744,146 @@ document.addEventListener("keydown",e=>{ if(!visor.classList.contains("abierto")
 let vx=null; visor.addEventListener("touchstart",e=>vx=e.touches[0].clientX,{passive:true});
 visor.addEventListener("touchend",e=>{if(vx===null)return; const dx=e.changedTouches[0].clientX-vx; if(Math.abs(dx)>40)(dx<0?$(".sig",visor):$(".ant",visor)).click(); vx=null;});
 
-CONFIG.galeria.forEach(cat=>{
-  const sec=document.createElement("section"); sec.className="gal deco"; sec.id=cat.id;
-  sec.innerHTML=`<div class="contenedor centro"><h2 class="corazon"></h2><p class="lead"></p><div class="grilla"></div><div class="gal-acciones"></div></div>`;
+CONFIG.galeria.forEach((cat,ci)=>{
+  const sec=document.createElement("section"); sec.className="gal"; sec.id=cat.id;
+  sec.innerHTML=`<div class="contenedor"><div class="gal-cab"><span class="num" data-anim></span><h2 data-anim></h2><p class="lead" data-anim></p></div><div class="grilla"></div><div class="gal-acciones"></div></div>`;
+  $(".num",sec).textContent=`${String(ci+1).padStart(2,"0")} · ${cat.fotos.length} fotos`;
   $("h2",sec).textContent=cat.titulo; $(".lead",sec).textContent=cat.texto;
   const g=$(".grilla",sec), l=cat.fotos.map(f=>({src:`img/${cat.id}/${f}`,alt:`${cat.titulo} ${f}`}));
-  l.forEach((it,k)=>{ const fig=document.createElement("figure"); if(k>=CONFIG.fotosVisibles) fig.classList.add("oculta"); fig.appendChild(img(it.src,it.alt,`${cat.id}/${cat.fotos[k]}`)); fig.onclick=()=>abrir(l,k); g.appendChild(fig); });
+  l.forEach((it,k)=>{ const fig=document.createElement("figure"); fig.dataset.lote=""; if(k>=CONFIG.fotosVisibles) fig.classList.add("oculta"); fig.appendChild(img(it.src,it.alt,`${cat.id}/${cat.fotos[k]}`)); fig.onclick=()=>abrir(l,k); fig.tabIndex=0; fig.onkeydown=e=>{if(e.key==="Enter")abrir(l,k)}; g.appendChild(fig); });
   const acc=$(".gal-acciones",sec);
-  if(l.length>CONFIG.fotosVisibles){ const b=document.createElement("button"); b.className="btn-sec"; b.textContent=`Ver más (${l.length-CONFIG.fotosVisibles})`; b.onclick=()=>{ const o=[...g.querySelectorAll(".oculta")]; o.slice(0,CONFIG.fotosVisibles).forEach(f=>f.classList.remove("oculta")); if(o.length<=CONFIG.fotosVisibles) b.remove(); else b.textContent=`Ver más (${o.length-CONFIG.fotosVisibles})`; }; acc.appendChild(b); }
+  if(l.length>CONFIG.fotosVisibles){ const b=document.createElement("button"); b.className="btn-sec"; b.textContent=`Ver más (${l.length-CONFIG.fotosVisibles})`;
+    b.onclick=()=>{ const o=$$(".oculta",g).slice(0,CONFIG.fotosVisibles); o.forEach(f=>f.classList.remove("oculta")); if(window.gsap&&!sinMovimiento) gsap.fromTo(o,{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.7,stagger:.05,ease:"power3.out",overwrite:true}); const r=$$(".oculta",g).length; if(!r) b.remove(); else b.textContent=`Ver más (${r})`; if(window.ScrollTrigger) ScrollTrigger.refresh(); };
+    acc.appendChild(b); }
   const w=document.createElement("a"); w.className="btn-wa"; w.dataset.wa=cat.mensajeWA; w.innerHTML=`<svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>`; w.append(cat.boton); acc.appendChild(w);
   $("#galeria").appendChild(sec);
 });
 
-// Videos: solo cargan al tocar play y suena uno a la vez
+// Fotos altas en la galería: patrón según columnas para que no queden huecos
+function acomodarGaleria(){
+  const cols=matchMedia("(min-width:1024px)").matches?4:matchMedia("(min-width:760px)").matches?3:2;
+  const patron={2:[0,5],3:[0],4:[0,1,4,7]}[cols];
+  $$(".grilla").forEach(g=>[...g.children].forEach((f,k)=>f.classList.toggle("alta",patron.includes(k%8))));
+  if(window.ScrollTrigger) ScrollTrigger.refresh();
+}
+acomodarGaleria();
+["(min-width:760px)","(min-width:1024px)"].forEach(q=>matchMedia(q).addEventListener("change",acomodarGaleria));
+
+// Videos: cargan al tocar play y suena uno a la vez
 CONFIG.videos.forEach((v,k)=>{
   const d=document.createElement("div"); d.className="video";
   d.appendChild(img(v.portada,"Entrega real "+(k+1),"video "+(k+1)));
   const p=document.createElement("button"); p.className="play"; p.setAttribute("aria-label","Reproducir video "+(k+1));
   p.onclick=()=>{
     const vid=document.createElement("video"); vid.src=v.video; vid.controls=true; vid.playsInline=true; vid.preload="auto";
-    vid.addEventListener("play",()=>document.querySelectorAll(".video video").forEach(o=>{if(o!==vid)o.pause()}));
-    d.innerHTML=""; d.appendChild(vid); vid.play().catch(()=>{});
+    vid.addEventListener("play",()=>$$(".video video").forEach(o=>{if(o!==vid)o.pause()}));
+    d.querySelector("img,.ph")?.remove(); p.remove(); d.appendChild(vid); vid.play().catch(()=>{});
   };
   d.appendChild(p); $("#videos").appendChild(d);
 });
 
+// Frase grande: se separa en palabras
+(function(){
+  const p=$("[data-lema]"); if(!p) return;
+  p.innerHTML=p.textContent.trim().split(/\s+/).map(w=>{ const r=w.startsWith("*"); w=w.replace(/\*/g,""); return `<span class="pal${r?" rosa":""}">${w}</span>`; }).join(" ");
+})();
+
+// Titular: se separa en palabras para la entrada
+(function(){
+  const h=$("#titular"); if(!h || sinMovimiento) return;
+  [...h.childNodes].forEach(n=>{ if(n.nodeType===3){ const f=document.createDocumentFragment(); n.textContent.split(/(\s+)/).forEach(t=>{ if(!t) return; if(/^\s+$/.test(t)) f.append(t); else { const s=document.createElement("span"); s.className="w"; s.textContent=t; f.append(s);} }); n.replaceWith(f);} else n.classList.add("w"); });
+})();
+
 $("#anio").textContent=new Date().getFullYear();
-enlazarWA();
+$$("[data-wa]").forEach(a=>{a.href=waURL(a.dataset.wa);a.target="_blank";a.rel="noopener"});
 
 // Menú de celular
 (function(){
-  const btn=document.querySelector(".menu-btn"), panel=$("#panel");
+  const btn=$(".menu-btn"), panel=$("#panel");
   const poner=v=>{ document.body.classList.toggle("menu-abierto",v); btn.setAttribute("aria-expanded",v); btn.setAttribute("aria-label",v?"Cerrar menú":"Abrir menú"); panel.setAttribute("aria-hidden",!v); document.body.style.overflow=v?"hidden":""; };
   btn.onclick=()=>poner(!document.body.classList.contains("menu-abierto"));
-  panel.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>poner(false)));
+  $$("a",panel).forEach(a=>a.addEventListener("click",()=>poner(false)));
   document.addEventListener("keydown",e=>{ if(e.key==="Escape") poner(false); });
 })();
 
-// Frase grande: cada palabra se enciende al cruzar la línea de lectura
+// Encabezado se esconde al bajar y vuelve al subir; menú marca la sección visible
 (function(){
-  const p=document.querySelector("[data-lema]"); if(!p) return;
-  p.innerHTML=p.textContent.trim().split(/\s+/).map(w=>{ const r=w.startsWith("*"); w=w.replace(/\*/g,""); return `<span class="pal${r?" rosa":""}">${w}</span>`; }).join(" ");
-  const pals=p.querySelectorAll(".pal");
-  if(matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)){ pals.forEach(x=>x.classList.add("on")); return; }
-  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("on"); io.unobserve(e.target); } }),{rootMargin:"0px 0px -38% 0px"});
-  pals.forEach(x=>io.observe(x));
+  const cab=$("#cabecera"); let ultimo=0, pend=false;
+  addEventListener("scroll",()=>{ if(pend) return; pend=true; requestAnimationFrame(()=>{ const y=scrollY; cab.classList.toggle("escondido", y>ultimo && y>400 && !document.body.classList.contains("menu-abierto")); ultimo=y; pend=false; }); },{passive:true});
+  const links=$$("nav a"); const obs=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) links.forEach(a=>a.getAttribute("href")==="#"+e.target.id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current")); }),{rootMargin:"-45% 0px -50% 0px"});
+  links.map(a=>$(a.getAttribute("href"))).filter(Boolean).forEach(s=>obs.observe(s));
+  // Botón flotante: aparece al pasar el inicio
+  const flot=$(".wa-flotante"); new IntersectionObserver(([e])=>flot.classList.toggle("oculto",e.isIntersecting),{threshold:.25}).observe($("#inicio"));
 })();
 
-// Menú: marca la sección que se está viendo
-(function(){
-  const links=[...document.querySelectorAll("nav a")]; const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
-  if(!("IntersectionObserver" in window)) return;
-  const obs=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ links.forEach(a=>{ if(a.getAttribute("href")==="#"+e.target.id) a.setAttribute("aria-current","true"); else a.removeAttribute("aria-current"); }); } }),{rootMargin:"-45% 0px -50% 0px"});
-  secs.forEach(s=>obs.observe(s));
-})();
+/* ================= Animaciones con GSAP ================= */
+addEventListener("DOMContentLoaded",()=>{
+  const mostrarTodo=()=>{ document.documentElement.classList.remove("js-anim"); $$("#lema .pal").forEach(p=>p.style.opacity=1); };
+  if(sinMovimiento || !window.gsap || !window.ScrollTrigger){ mostrarTodo(); return; }
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.defaults({ease:"power3.out",duration:.9});
 
-// Animación al aparecer
-const piezas=document.querySelectorAll("main section:not(#lema) .contenedor > *, .tarjeta, .paso, .video, .faq details");
-if("IntersectionObserver" in window){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
-  piezas.forEach((el,k)=>{ if(el.closest("#inicio")) return; el.classList.add("reveal"); if(el.matches(".tarjeta,.paso,.video,.faq details")) el.style.transitionDelay=(([...el.parentNode.children].indexOf(el))%4)*90+"ms"; io.observe(el); });
-  // Botón flotante oculto mientras se ve el botón del inicio
-  const flot=document.querySelector(".wa-flotante"), cta=document.querySelector("#inicio .hero-texto");
-  new IntersectionObserver(([e])=>flot.classList.toggle("oculto",e.isIntersecting)).observe(cta);
-}
+  // Entrada del inicio
+  const tl=gsap.timeline({delay:.1});
+  tl.fromTo(".chip-inicio",{y:20,autoAlpha:0},{y:0,autoAlpha:1,duration:.6})
+    .from("#titular .w",{yPercent:110,autoAlpha:0,rotate:4,stagger:.035,duration:.8},"-=.3")
+    .from(".hero h1 .trazo path",{strokeDasharray:260,strokeDashoffset:260,duration:.9,ease:"power2.inOut"},"-=.35")
+    .set(".hero-fotos",{autoAlpha:1},"<-.6")
+    .from(".polaroid.frente",{y:80,rotate:-10,scale:.9,autoAlpha:0,duration:1.1,ease:"back.out(1.4)"},"<")
+    .from(".polaroid.d1",{x:-60,rotate:-20,autoAlpha:0,duration:1},"<.15")
+    .from(".polaroid.d2",{x:60,rotate:20,autoAlpha:0,duration:1},"<")
+    .from(".sticker.s1,.sticker.s2,.sticker.s3",{scale:0,autoAlpha:0,stagger:.12,duration:.6,ease:"back.out(2.2)"},"-=.5")
+    .fromTo(".hero-texto [data-anim]",{y:24,autoAlpha:0},{y:0,autoAlpha:1,stagger:.12,duration:.7},"-=.7");
+
+  // Stickers flotando
+  gsap.to(".sticker.s1",{y:-10,rotate:-4,duration:2.4,yoyo:true,repeat:-1,ease:"sine.inOut",delay:1.8});
+  gsap.to(".sticker.s2",{y:10,rotate:9,duration:2.8,yoyo:true,repeat:-1,ease:"sine.inOut",delay:2});
+  gsap.to(".sticker.s3",{rotate:22,scale:1.12,duration:1.6,yoyo:true,repeat:-1,ease:"sine.inOut",delay:2.2});
+
+  // Parallax suave de las fotos del inicio al bajar
+  gsap.to(".hero-fotos",{yPercent:-10,ease:"none",scrollTrigger:{trigger:"#inicio",start:"top top",end:"bottom top",scrub:1}});
+  gsap.to(".hero-titulo",{yPercent:12,ease:"none",scrollTrigger:{trigger:"#inicio",start:"top top",end:"bottom top",scrub:1}});
+
+  // Cintas que se mueven con el scroll
+  gsap.to(".cinta-ocasiones:not(.dos)",{rotate:-3.5,ease:"none",scrollTrigger:{trigger:".cinta-ocasiones",start:"top bottom",end:"bottom top",scrub:1}});
+
+  // Elementos sueltos fuera del inicio
+  $$("[data-anim]").filter(el=>!el.closest("#inicio")).forEach(el=>{
+    gsap.fromTo(el,{autoAlpha:0,y:40},{autoAlpha:1,y:0,duration:1,scrollTrigger:{trigger:el,start:"top 88%",once:true}});
+  });
+
+  // Tarjetas y fotos de galería en lotes
+  gsap.set("[data-lote]",{autoAlpha:0,y:50});
+  ScrollTrigger.batch("[data-lote]",{start:"top 92%",once:true,onEnter:b=>gsap.to(b,{autoAlpha:1,y:0,stagger:.08,duration:.9,overwrite:true,clearProps:"transform"})});
+
+  // Frase grande: cada palabra se ilumina con el scroll
+  gsap.to("#lema .pal",{opacity:1,stagger:.12,ease:"none",scrollTrigger:{trigger:"#lema",start:"top 70%",end:"bottom 75%",scrub:.6}});
+  gsap.from(".osito-lema",{scale:.4,rotate:-20,autoAlpha:0,duration:1,ease:"back.out(2)",scrollTrigger:{trigger:"#lema",start:"top 75%",once:true}});
+
+  // Cómo funciona: la línea se dibuja y los pasos aparecen
+  const linea=$(".camino-linea .progreso");
+  const horizontal=matchMedia("(min-width:1024px)").matches;
+  gsap.to(linea,{[horizontal?"scaleX":"scaleY"]:1,ease:"none",scrollTrigger:{trigger:".camino",start:"top 70%",end:"bottom 60%",scrub:.6}});
+  $$(".paso").forEach((p,k)=>{
+    gsap.from(p.querySelector(".n"),{scale:0,rotate:-30,autoAlpha:0,duration:.8,ease:"back.out(2)",scrollTrigger:{trigger:p,start:"top 85%",once:true}});
+    gsap.from(p.querySelector(".caja"),{y:30,autoAlpha:0,duration:.9,delay:.1,scrollTrigger:{trigger:p,start:"top 85%",once:true}});
+  });
+
+  // Videos: entran como teléfonos desde abajo
+  gsap.from(".video",{y:120,rotate:(i)=>[-8,0,8][i%3],autoAlpha:0,stagger:.15,duration:1.1,scrollTrigger:{trigger:"#videos",start:"top 85%",once:true}});
+
+  // Preguntas
+  gsap.from(".faq details",{y:30,autoAlpha:0,stagger:.07,duration:.8,scrollTrigger:{trigger:".faq",start:"top 85%",once:true}});
+
+  // Contacto: las orejas del osito se asoman
+  gsap.from(".oreja",{y:70,duration:1,ease:"back.out(1.8)",stagger:.12,scrollTrigger:{trigger:"#contacto",start:"top 70%",once:true}});
+
+  // Foto de nosotros con parallax
+  gsap.to(".nos-foto .marco",{yPercent:-8,rotate:3,ease:"none",scrollTrigger:{trigger:"#nosotros",start:"top bottom",end:"bottom top",scrub:1}});
+
+  addEventListener("load",()=>ScrollTrigger.refresh());
+});
 </script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ositos Amorosos Cuenca","url":"https://imouraad.github.io/ositos-amorosos-cuenca/","image":"https://imouraad.github.io/ositos-amorosos-cuenca/img/carrusel/01.webp","telephone":"+593983774115","areaServed":"Cuenca, Ecuador","address":{"@type":"PostalAddress","addressLocality":"Cuenca","addressCountry":"EC"},"sameAs":["https://www.tiktok.com/@ositos_amorosos_cuenca","https://www.facebook.com/profile.php?id=100094593905218"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿En qué zonas hacen entregas?","acceptedAnswer":{"@type":"Answer","text":"Atendemos en Cuenca. Si la dirección está fuera de la ciudad, escríbenos y lo revisamos contigo."}},{"@type":"Question","name":"¿Cuánto cuesta una sorpresa?","acceptedAnswer":{"@type":"Answer","text":"Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto."}},{"@type":"Question","name":"¿Con cuánto tiempo debo reservar?","acceptedAnswer":{"@type":"Answer","text":"Mientras antes, mejor, sobre todo en fechas como San Valentín o Navidad. Mándanos la fecha y la hora y te confirmamos si hay disponibilidad."}},{"@type":"Question","name":"¿Puedo elegir el osito?","acceptedAnswer":{"@type":"Answer","text":"Sí. Por WhatsApp te mostramos las temáticas disponibles y eliges la que más le guste a esa persona."}},{"@type":"Question","name":"¿Qué puedo enviar con el osito?","acceptedAnswer":{"@type":"Answer","text":"Flores, arreglos, peluches u otro detalle que tengas en mente."}},{"@type":"Question","name":"¿Graban el momento de la entrega?","acceptedAnswer":{"@type":"Answer","text":"Sí. Grabamos la entrega para que veas su reacción y la guardes de recuerdo."}},{"@type":"Question","name":"¿La entrega siempre la hacen los ositos?","acceptedAnswer":{"@type":"Answer","text":"Según el pedido, la entrega la hacen los ositos o una persona de nuestro equipo."}}]}]</script>
 </body>
 </html>
