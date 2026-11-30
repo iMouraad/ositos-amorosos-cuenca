@@ -44,6 +44,19 @@ section{padding:72px 0}
 /* Placeholder de fotos que aún no llegan */
 .ph{width:100%;height:100%;background:repeating-linear-gradient(45deg,var(--rosa-suave) 0 14px,#fff6f8 14px 28px);display:flex;align-items:center;justify-content:center;color:var(--rosa-fuerte);font-family:var(--titulos);font-size:.9rem;text-align:center;padding:10px}
 
+/* Decoración: corazones y huellitas */
+.deco{position:relative;overflow:hidden}
+.deco::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='%23F2A9BA' fill-opacity='.35'%3E%3Cpath d='M30 42c-6-8-20-4-18 7 2 8 18 18 18 18s16-10 18-18c2-11-12-15-18-7z'/%3E%3Cpath d='M160 150c-4-6-14-3-13 5 1 6 13 13 13 13s12-7 13-13c1-8-9-11-13-5z'/%3E%3C/g%3E%3Cg fill='%23C9B3E6' fill-opacity='.35'%3E%3Cellipse cx='150' cy='52' rx='9' ry='8'/%3E%3Ccircle cx='138' cy='38' r='4'/%3E%3Ccircle cx='147' cy='33' r='4'/%3E%3Ccircle cx='157' cy='34' r='4'/%3E%3Ccircle cx='164' cy='41' r='4'/%3E%3Cellipse cx='55' cy='165' rx='8' ry='7'/%3E%3Ccircle cx='44' cy='153' r='3.5'/%3E%3Ccircle cx='52' cy='148' r='3.5'/%3E%3Ccircle cx='61' cy='149' r='3.5'/%3E%3Ccircle cx='67' cy='156' r='3.5'/%3E%3C/g%3E%3C/svg%3E");}
+.deco > *{position:relative}
+h2.corazon::after{content:"";display:block;width:34px;height:14px;margin:.5rem auto 0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 14'%3E%3Cpath d='M0 7h11M23 7h11' stroke='%23E890A5' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M17 12s-5-3-5-6.2C12 4 13.2 3 14.6 3c1 0 1.8.6 2.4 1.4C17.6 3.6 18.4 3 19.4 3 20.8 3 22 4 22 5.8 22 9 17 12 17 12z' fill='%23E890A5'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Animación al bajar */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
 /* Encabezado */
 header{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(232,144,165,.25)}
 .barra{display:flex;align-items:center;justify-content:space-between;height:68px}
@@ -152,8 +165,10 @@ footer .logo{width:64px;height:64px;margin:0 auto 12px}
 footer small{opacity:.7}
 
 /* WhatsApp flotante */
-.wa-flotante{position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(31,177,85,.45);animation:latido 2.6s infinite}
+.wa-flotante{transition:opacity .3s,transform .3s;position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(31,177,85,.45);animation:latido 2.6s infinite}
 .wa-flotante svg{width:34px;height:34px;fill:#fff}
+.wa-flotante.oculto{opacity:0;pointer-events:none;transform:scale(.6);animation:none}
+@media (max-width:759px){.wa-flotante{width:56px;height:56px;right:14px;bottom:14px}.wa-flotante svg{width:30px;height:30px}}
 @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 @media (prefers-reduced-motion:reduce){.wa-flotante{animation:none}.pista{transition:none}}
 
@@ -193,7 +208,7 @@ footer small{opacity:.7}
 
 <main>
 <!-- 3.1 INICIO -->
-<section id="inicio">
+<section id="inicio" class="deco">
   <div class="contenedor hero">
     <div class="carrusel" id="carrusel" aria-roledescription="carrusel">
       <div class="pista"></div>
@@ -227,7 +242,7 @@ footer small{opacity:.7}
 <!-- 3.3 NUESTRO SERVICIO -->
 <section id="servicio">
   <div class="contenedor centro">
-    <h2>Una sorpresa que se vive y se recuerda</h2>
+    <h2 class="corazon">Una sorpresa que se vive y se recuerda</h2>
     <p class="lead">Elige a tu osito, el obsequio que quieres entregar y el momento. Nosotros nos encargamos de llegar a tiempo, entregar con cariño y grabar la reacción.</p>
     <div class="tarjetas" id="tarjetas"></div>
   </div>
@@ -236,9 +251,9 @@ footer small{opacity:.7}
 <div id="galeria"></div>
 
 <!-- 3.4 CÓMO FUNCIONA -->
-<section id="como">
+<section id="como" class="deco">
   <div class="contenedor centro">
-    <h2>Cómo funciona</h2>
+    <h2 class="corazon">Cómo funciona</h2>
     <p class="lead">Reservar es fácil y todo se coordina por WhatsApp.</p>
     <div class="pasos" style="text-align:left">
       <div class="paso"><p>Escríbenos por WhatsApp y elige la temática del osito disponible.</p></div>
@@ -264,7 +279,7 @@ footer small{opacity:.7}
 <!-- 3.6 REDES -->
 <section id="redes">
   <div class="contenedor centro">
-    <h2>Míranos en acción</h2>
+    <h2 class="corazon">Míranos en acción</h2>
     <p class="lead">Miles de personas ya siguen nuestras sorpresas en Facebook y TikTok. Mira cómo reaccionan.</p>
     <div class="videos" id="videos"></div>
     <div class="redes-btns">
@@ -323,6 +338,8 @@ footer small{opacity:.7}
    CONFIGURACIÓN: todo lo editable de la página está aquí.
    Para cambiar fotos solo hay que tocar estas listas.
    ========================================================= */
+// ordenar(total, [destacadas]): las destacadas salen primero, luego el resto en orden
+function ordenar(n,dest){const f=x=>String(x).padStart(2,"0")+".jpg";const r=dest.map(f);for(let i=1;i<=n;i++)if(!dest.includes(i))r.push(f(i));return r}
 function numerar(n){return Array.from({length:n},(_,i)=>String(i+1).padStart(2,"0")+".jpg")}
 const CONFIG = {
   whatsapp: "593983774115",
@@ -355,12 +372,12 @@ const CONFIG = {
 
   // Galería por categorías (en este orden). "fotos" = nombres de archivo dentro de su carpeta.
   galeria: [
-    {id:"ositos", titulo:"Nuestros ositos", texto:"Elige el traje y la temática que más le guste a esa persona.", boton:"Quiero un osito", mensajeWA:"Hola, quiero ver los ositos disponibles", fotos:numerar(59)},
-    {id:"arreglos", titulo:"Arreglos", texto:"Detalles armados con cariño para cada ocasión.", boton:"Quiero un arreglo", mensajeWA:"Hola, me interesa un arreglo", fotos:numerar(25)},
-    {id:"flores", titulo:"Flores", texto:"Ramos frescos que llegan de la mano de un osito.", boton:"Quiero flores", mensajeWA:"Hola, me interesan las flores", fotos:numerar(40)},
-    {id:"peluches", titulo:"Peluches", texto:"Un abrazo suave que se queda para siempre.", boton:"Quiero un peluche", mensajeWA:"Hola, me interesa un peluche", fotos:numerar(33)}
+    {id:"ositos", titulo:"Nuestros ositos", texto:"Elige el traje y la temática que más le guste a esa persona.", boton:"Quiero un osito", mensajeWA:"Hola, quiero ver los ositos disponibles", fotos:ordenar(59,[16,20,29,21,30,31,49,52,56,58,17,27,5,2,28,18])},
+    {id:"arreglos", titulo:"Arreglos", texto:"Detalles armados con cariño para cada ocasión.", boton:"Quiero un arreglo", mensajeWA:"Hola, me interesa un arreglo", fotos:ordenar(25,[1,20,11,21,10,14,15,19])},
+    {id:"flores", titulo:"Flores", texto:"Ramos frescos que llegan de la mano de un osito.", boton:"Quiero flores", mensajeWA:"Hola, me interesan las flores", fotos:ordenar(40,[6,17,21,13,16,30,5,29])},
+    {id:"peluches", titulo:"Peluches", texto:"Un abrazo suave que se queda para siempre.", boton:"Quiero un peluche", mensajeWA:"Hola, me interesa un peluche", fotos:ordenar(33,[10,22,25,9,3,4,12,28])}
   ],
-  fotosVisibles: 8,   // cuántas se ven antes de "Ver más"
+  fotosVisibles: 8,   // cuántas se ven al inicio y cuántas más muestra cada "Ver más"
 
   // Videos de Míranos en acción (carpeta img/videos/)
   videos: [
@@ -438,13 +455,13 @@ let vx=null; visor.addEventListener("touchstart",e=>vx=e.touches[0].clientX,{pas
 visor.addEventListener("touchend",e=>{if(vx===null)return; const dx=e.changedTouches[0].clientX-vx; if(Math.abs(dx)>40)(dx<0?$(".sig",visor):$(".ant",visor)).click(); vx=null;});
 
 CONFIG.galeria.forEach(cat=>{
-  const sec=document.createElement("section"); sec.className="gal"; sec.id=cat.id;
-  sec.innerHTML=`<div class="contenedor centro"><h2></h2><p class="lead"></p><div class="grilla"></div><div class="gal-acciones"></div></div>`;
+  const sec=document.createElement("section"); sec.className="gal deco"; sec.id=cat.id;
+  sec.innerHTML=`<div class="contenedor centro"><h2 class="corazon"></h2><p class="lead"></p><div class="grilla"></div><div class="gal-acciones"></div></div>`;
   $("h2",sec).textContent=cat.titulo; $(".lead",sec).textContent=cat.texto;
   const g=$(".grilla",sec), l=cat.fotos.map(f=>({src:`img/${cat.id}/${f}`,alt:`${cat.titulo} ${f}`}));
   l.forEach((it,k)=>{ const fig=document.createElement("figure"); if(k>=CONFIG.fotosVisibles) fig.classList.add("oculta"); fig.appendChild(img(it.src,it.alt,`${cat.id}/${cat.fotos[k]}`)); fig.onclick=()=>abrir(l,k); g.appendChild(fig); });
   const acc=$(".gal-acciones",sec);
-  if(l.length>CONFIG.fotosVisibles){ const b=document.createElement("button"); b.className="btn-sec"; b.textContent="Ver más"; b.onclick=()=>{ g.querySelectorAll(".oculta").forEach(f=>f.classList.remove("oculta")); b.remove(); }; acc.appendChild(b); }
+  if(l.length>CONFIG.fotosVisibles){ const b=document.createElement("button"); b.className="btn-sec"; b.textContent=`Ver más (${l.length-CONFIG.fotosVisibles})`; b.onclick=()=>{ const o=[...g.querySelectorAll(".oculta")]; o.slice(0,CONFIG.fotosVisibles).forEach(f=>f.classList.remove("oculta")); if(o.length<=CONFIG.fotosVisibles) b.remove(); else b.textContent=`Ver más (${o.length-CONFIG.fotosVisibles})`; }; acc.appendChild(b); }
   const w=document.createElement("a"); w.className="btn-wa"; w.dataset.wa=cat.mensajeWA; w.innerHTML=`<svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>`; w.append(cat.boton); acc.appendChild(w);
   $("#galeria").appendChild(sec);
 });
@@ -464,6 +481,16 @@ CONFIG.videos.forEach((v,k)=>{
 
 $("#anio").textContent=new Date().getFullYear();
 enlazarWA();
+
+// Animación al aparecer
+const piezas=document.querySelectorAll("main section .contenedor > *, .tarjeta, .paso, .video");
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+  piezas.forEach((el,k)=>{ if(el.closest("#inicio")) return; el.classList.add("reveal"); if(el.matches(".tarjeta,.paso,.video")) el.style.transitionDelay=(([...el.parentNode.children].indexOf(el))%4)*90+"ms"; io.observe(el); });
+  // Botón flotante oculto mientras se ve el botón del inicio
+  const flot=document.querySelector(".wa-flotante"), cta=document.querySelector("#inicio .hero-texto");
+  new IntersectionObserver(([e])=>flot.classList.toggle("oculto",e.isIntersecting)).observe(cta);
+}
 </script>
 </body>
 </html>
