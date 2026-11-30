@@ -7,7 +7,12 @@
 <meta name="description" content="En Cuenca, nuestros ositos entregan flores y regalos con música, cariño y video del momento. Reserva por WhatsApp.">
 <meta property="og:title" content="Ositos Amorosos Cuenca">
 <meta property="og:description" content="Sorprende a quien quieres con un osito que le lleva flores y un recuerdo para toda la vida.">
-<meta property="og:image" content="img/logo.jpg">
+<meta property="og:image" content="https://imouraad.github.io/ositos-amorosos-cuenca/img/carrusel/01.webp">
+<meta property="og:url" content="https://imouraad.github.io/ositos-amorosos-cuenca/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://imouraad.github.io/ositos-amorosos-cuenca/">
 <meta name="theme-color" content="#F7C6D0">
 <link rel="icon" href="img/logo.webp">
 <link rel="preload" as="image" href="img/carrusel/mini/01.webp" imagesrcset="img/carrusel/mini/01.webp 640w, img/carrusel/01.webp 1600w" imagesizes="(min-width:760px) 50vw, 100vw" fetchpriority="high">
@@ -16,6 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
+  --curva:cubic-bezier(0.22,1,0.36,1);
   --rosa:#F7C6D0; --rosa-suave:#FDEEF1; --rosa-fuerte:#E890A5;
   --durazno:#FBDCC8; --lila:#E3D6F3;
   --crema:#FFF8F0; --blanco:#FFFDFB;
@@ -30,15 +36,16 @@ body{overflow-x:hidden}
 body{font-family:var(--texto);color:var(--marron);background:var(--crema);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--titulos);line-height:1.15;font-weight:600}
+h1,h2,h3{font-family:var(--titulos);line-height:1.15;font-weight:600;text-wrap:balance}
+p,li,summary{text-wrap:pretty}
 h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:.6rem}
 .contenedor{width:min(1200px,100% - 32px);margin-inline:auto}
-section{padding:clamp(52px,8vw,104px) 0}
+section{padding:clamp(52px,8vw,104px) 0;scroll-margin-top:60px}
 .centro{text-align:center}
 .lead{color:var(--marron-suave);max-width:620px;margin:0 auto 2rem;font-size:1.05rem}
 
 /* Botones */
-.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--wa);color:#fff;text-decoration:none;font-family:var(--titulos);font-weight:600;font-size:1.08rem;padding:15px 26px;border-radius:999px;box-shadow:0 8px 22px rgba(31,177,85,.35);transition:transform .15s,background .15s}
+.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--wa);color:#fff;text-decoration:none;font-family:var(--titulos);font-weight:600;font-size:1.08rem;padding:15px 26px;border-radius:999px;box-shadow:0 8px 22px rgba(31,177,85,.35);transition:transform .3s var(--curva),background .3s var(--curva)}
 .btn-wa:hover{background:var(--wa-osc);transform:translateY(-2px)}
 .btn-wa svg{width:22px;height:22px;flex:none}
 .btn-sec{display:inline-block;background:#fff;border:2px solid var(--rosa-fuerte);color:var(--marron);font-family:var(--titulos);font-weight:600;padding:11px 22px;border-radius:999px;cursor:pointer;font-size:1rem}
@@ -55,9 +62,59 @@ h2.corazon::after{content:"";display:block;width:34px;height:14px;margin:.5rem a
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 14'%3E%3Cpath d='M0 7h11M23 7h11' stroke='%23E890A5' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M17 12s-5-3-5-6.2C12 4 13.2 3 14.6 3c1 0 1.8.6 2.4 1.4C17.6 3.6 18.4 3 19.4 3 20.8 3 22 4 22 5.8 22 9 17 12 17 12z' fill='%23E890A5'/%3E%3C/svg%3E") center/contain no-repeat}
 
 /* Animación al bajar */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--curva),transform .7s var(--curva)}
 .reveal.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* Accesibilidad y estados */
+.saltar{position:absolute;left:12px;top:-60px;z-index:200;background:var(--marron);color:#fff;padding:10px 16px;border-radius:12px;font-weight:700;text-decoration:none;transition:top .3s var(--curva)}
+.saltar:focus{top:12px}
+:focus-visible{outline:3px solid var(--rosa-fuerte);outline-offset:3px}
+.btn-wa:active,.btn-sec:active,.btn-red:active,.flecha:active,.play:active{transform:scale(.98)}
+.btn-sec,.btn-red{transition:transform .3s var(--curva),background .3s var(--curva)}
+.btn-sec:hover{background:var(--rosa-suave)}
+.btn-red:hover{background:#5d4135}
+
+/* Prueba bajo el botón del inicio */
+.prueba{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;list-style:none}
+.prueba li{background:#fff;border:1px solid rgba(232,144,165,.35);border-radius:999px;padding:6px 14px;font-size:.875rem;font-weight:700;color:var(--marron-suave)}
+
+/* Frase grande que se ilumina palabra por palabra */
+#lema{background:var(--crema);padding:clamp(72px,12vw,140px) 0}
+#lema p{font-family:var(--titulos);font-weight:600;font-size:clamp(1.875rem,4.2vw,3.75rem);line-height:1.12;max-width:860px;margin:0 auto;text-align:center;text-wrap:balance}
+#lema .pal{color:var(--marron);opacity:.28;transition:opacity .5s var(--curva)}
+#lema .pal.on{opacity:1}
+#lema .pal.rosa.on{color:var(--rosa-fuerte)}
+@media (prefers-reduced-motion:reduce){#lema .pal{opacity:1;transition:none}}
+
+/* Preguntas frecuentes */
+#preguntas{background:var(--blanco)}
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px;text-align:left}
+.faq details{background:#fff;border:1px solid rgba(232,144,165,.3);border-radius:18px;box-shadow:0 4px 14px rgba(74,50,40,.05)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 20px;font-family:var(--titulos);font-weight:600;font-size:1.06rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:20px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--rosa-fuerte);border-bottom:2.5px solid var(--rosa-fuerte);transform:translateY(-70%) rotate(45deg);transition:transform .5s var(--curva)}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 20px 20px;color:var(--marron-suave)}
+
+/* Menú en celular y tablet */
+.menu-btn{display:none;width:44px;height:44px;border:none;background:#fff;border-radius:50%;box-shadow:var(--sombra);cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:13px;right:13px;height:2.5px;background:var(--marron);border-radius:2px;transition:transform .5s var(--curva),opacity .3s var(--curva)}
+.menu-btn span:nth-child(1){top:16px}.menu-btn span:nth-child(2){top:21px}.menu-btn span:nth-child(3){top:26px}
+.menu-abierto .menu-btn span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-abierto .menu-btn span:nth-child(2){opacity:0}
+.menu-abierto .menu-btn span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.panel{position:fixed;inset:68px 0 0;z-index:49;background:rgba(255,248,240,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;opacity:0;pointer-events:none;transition:opacity .4s var(--curva)}
+.panel a{font-family:var(--titulos);font-size:1.875rem;font-weight:600;text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .5s var(--curva),transform .5s var(--curva)}
+.menu-abierto .panel{opacity:1;pointer-events:auto}
+.menu-abierto .panel a{opacity:1;transform:none}
+.menu-abierto .panel a:nth-child(2){transition-delay:60ms}.menu-abierto .panel a:nth-child(3){transition-delay:120ms}.menu-abierto .panel a:nth-child(4){transition-delay:180ms}.menu-abierto .panel a:nth-child(5){transition-delay:240ms}.menu-abierto .panel a:nth-child(6){transition-delay:300ms}
+.panel .btn-wa{font-size:1.08rem;margin-top:12px;opacity:0;transform:translateY(24px);transition:opacity .5s var(--curva) 340ms,transform .5s var(--curva) 340ms}
+.menu-abierto .panel .btn-wa{opacity:1;transform:none}
+@media (max-width:1023px){.menu-btn{display:block}.acciones-barra{display:flex;gap:10px;align-items:center}}
+@media (min-width:1024px){.panel{display:none}}
+@media (prefers-reduced-motion:reduce){.panel a,.panel .btn-wa{transform:none!important;transition:opacity .2s!important}}
+nav a[aria-current]{color:var(--marron);text-decoration:underline;text-decoration-color:var(--rosa-fuerte);text-underline-offset:6px;text-decoration-thickness:2px}
 
 /* Encabezado */
 header{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(232,144,165,.25)}
@@ -76,13 +133,13 @@ nav a:hover{color:var(--marron)}
 #inicio{padding:20px 0 56px;background:linear-gradient(180deg,var(--crema),var(--rosa-suave))}
 .hero{display:grid;gap:28px}
 .carrusel{position:relative;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);aspect-ratio:4/5;background:var(--rosa-suave);touch-action:pan-y}
-.pista{display:flex;height:100%;transition:transform .55s ease}
+.pista{display:flex;height:100%;transition:transform .6s var(--curva)}
 .slide{flex:0 0 100%;height:100%}
 .slide img,.slide .ph{width:100%;height:100%;object-fit:cover}
 .flecha{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.85);color:var(--marron);font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.12)}
 .flecha.izq{left:12px}.flecha.der{right:12px}
 .puntos{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:7px}
-.puntos button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.6);cursor:pointer;padding:0;transition:all .2s}
+.puntos button{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.6);cursor:pointer;padding:0;transition:width .3s var(--curva),background .3s var(--curva)}
 .puntos button.activo{background:#fff;width:24px;border-radius:6px}
 .hero-texto h1{font-size:clamp(1.8rem,2.6vw + 1rem,3.1rem);margin-bottom:1rem}
 .hero-texto p{font-size:1.1rem;color:var(--marron-suave);margin-bottom:1.6rem}
@@ -105,13 +162,13 @@ nav a:hover{color:var(--marron)}
 .tarjeta h3{font-size:1.02rem;padding:12px 14px 14px;text-align:center}
 
 /* Galería */
-.gal{padding:clamp(48px,7vw,90px) 0;content-visibility:auto;contain-intrinsic-size:auto 1400px}
+.gal{padding:clamp(48px,7vw,90px) 0}
 .gal:nth-of-type(odd){background:var(--crema)}
 .gal:nth-of-type(even){background:var(--rosa-suave)}
 .gal h2{font-size:clamp(1.6rem,4.5vw,2.2rem)}
 .grilla{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:24px}
 .grilla figure{aspect-ratio:1/1;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#fff}
-.grilla figure img,.grilla figure.ph{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.grilla figure img,.grilla figure.ph{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--curva)}
 .grilla figure:hover img{transform:scale(1.04)}
 .grilla figure.oculta{display:none}
 .gal-acciones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
@@ -167,7 +224,7 @@ footer .logo{width:64px;height:64px;margin:0 auto 12px}
 footer small{opacity:.7}
 
 /* WhatsApp flotante */
-.wa-flotante{transition:opacity .3s,transform .3s;position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(31,177,85,.45);animation:latido 2.6s infinite}
+.wa-flotante{transition:opacity .3s var(--curva),transform .5s var(--curva);position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(31,177,85,.45);animation:latido 2.6s infinite}
 .wa-flotante svg{width:34px;height:34px;fill:#fff}
 .wa-flotante.oculto{opacity:0;pointer-events:none;transform:scale(.6);animation:none}
 @media (max-width:759px){.wa-flotante{width:56px;height:56px;right:14px;bottom:14px}.wa-flotante svg{width:30px;height:30px}}
@@ -220,8 +277,10 @@ footer small{opacity:.7}
   .videos{max-width:1000px}
 }
 </style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Ositos Amorosos Cuenca", "url": "https://imouraad.github.io/ositos-amorosos-cuenca/", "image": "https://imouraad.github.io/ositos-amorosos-cuenca/img/carrusel/01.webp", "telephone": "+593983774115", "areaServed": "Cuenca, Ecuador", "address": {"@type": "PostalAddress", "addressLocality": "Cuenca", "addressCountry": "EC"}, "sameAs": ["https://www.tiktok.com/@ositos_amorosos_cuenca", "https://www.facebook.com/profile.php?id=100094593905218"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿En qué zonas hacen entregas?", "acceptedAnswer": {"@type": "Answer", "text": "Atendemos en Cuenca. Si la dirección está fuera de la ciudad, escríbenos y lo revisamos contigo."}}, {"@type": "Question", "name": "¿Cuánto cuesta una sorpresa?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto."}}, {"@type": "Question", "name": "¿Con cuánto tiempo debo reservar?", "acceptedAnswer": {"@type": "Answer", "text": "Mientras antes, mejor, sobre todo en fechas como San Valentín o Navidad. Mándanos la fecha y la hora y te confirmamos si hay disponibilidad."}}, {"@type": "Question", "name": "¿Puedo elegir el osito?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Por WhatsApp te mostramos las temáticas disponibles y eliges la que más le guste a esa persona."}}, {"@type": "Question", "name": "¿Qué puedo enviar con el osito?", "acceptedAnswer": {"@type": "Answer", "text": "Flores, arreglos, peluches u otro detalle que tengas en mente."}}, {"@type": "Question", "name": "¿Graban el momento de la entrega?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Grabamos la entrega para que veas su reacción y la guardes de recuerdo."}}, {"@type": "Question", "name": "¿La entrega siempre la hacen los ositos?", "acceptedAnswer": {"@type": "Answer", "text": "Según el pedido, la entrega la hacen los ositos o una persona de nuestro equipo."}}]}]</script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header>
   <div class="contenedor barra">
@@ -230,13 +289,25 @@ footer small{opacity:.7}
       <li><a href="#servicio">Servicio</a></li>
       <li><a href="#como">Cómo funciona</a></li>
       <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul></nav>
-    <a class="btn-wa" data-wa="Hola, quiero información sobre las sorpresas con ositos" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg><span class="txt">Reservar</span></a>
+    <div class="acciones-barra">
+      <a class="btn-wa" data-wa="Hola, quiero información sobre las sorpresas con ositos" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg><span class="txt">Reservar</span></a>
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
+<div class="panel" id="panel" aria-hidden="true">
+  <a href="#servicio">Servicio</a>
+  <a href="#ositos">Galería</a>
+  <a href="#como">Cómo funciona</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#preguntas">Preguntas</a>
+  <a class="btn-wa" data-wa="Hola, quiero reservar una sorpresa con ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Reservar por WhatsApp</a>
+</div>
 
-<main>
+<main id="contenido">
 <!-- 3.1 INICIO -->
 <section id="inicio" class="deco">
   <div class="contenedor hero">
@@ -250,6 +321,10 @@ footer small{opacity:.7}
       <h1>Sorprende a quien quieres con un osito que le lleva flores y un recuerdo para toda la vida</h1>
       <p>En Cuenca, nuestros ositos entregan flores y regalos con música, cariño y video del momento.</p>
       <a class="btn-wa" data-wa="Hola, quiero sorprender a alguien con los ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Quiero sorprender a alguien</a>
+      <ul class="prueba">
+        <li>Entregas en Cuenca</li>
+        <li>Grabamos su reacción</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -275,6 +350,13 @@ footer small{opacity:.7}
     <h2 class="corazon">Una sorpresa que se vive y se recuerda</h2>
     <p class="lead">Elige a tu osito, el obsequio que quieres entregar y el momento. Nosotros nos encargamos de llegar a tiempo, entregar con cariño y grabar la reacción.</p>
     <div class="tarjetas" id="tarjetas"></div>
+  </div>
+</section>
+
+<!-- Frase grande -->
+<section id="lema" aria-label="Lo que hacemos">
+  <div class="contenedor">
+    <p data-lema>Tú eliges a quién sorprender. Nosotros llegamos con el osito, las flores y la cámara lista para su *reacción.*</p>
   </div>
 </section>
 
@@ -315,6 +397,23 @@ footer small{opacity:.7}
     <div class="redes-btns">
       <a class="btn-red" href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ico-tt"/></svg>Síguenos en TikTok</a>
       <a class="btn-red" href="https://www.facebook.com/profile.php?id=100094593905218" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#ico-fb"/></svg>Síguenos en Facebook</a>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+<section id="preguntas">
+  <div class="contenedor centro">
+    <h2 class="corazon">Preguntas frecuentes</h2>
+    <p class="lead">Lo que más nos preguntan antes de reservar.</p>
+    <div class="faq">
+      <details><summary>¿En qué zonas hacen entregas?</summary><p>Atendemos en Cuenca. Si la dirección está fuera de la ciudad, escríbenos y lo revisamos contigo.</p></details>
+      <details><summary>¿Cuánto cuesta una sorpresa?</summary><p>Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto.</p></details>
+      <details><summary>¿Con cuánto tiempo debo reservar?</summary><p>Mientras antes, mejor, sobre todo en fechas como San Valentín o Navidad. Mándanos la fecha y la hora y te confirmamos si hay disponibilidad.</p></details>
+      <details><summary>¿Puedo elegir el osito?</summary><p>Sí. Por WhatsApp te mostramos las temáticas disponibles y eliges la que más le guste a esa persona.</p></details>
+      <details><summary>¿Qué puedo enviar con el osito?</summary><p>Flores, arreglos, peluches u otro detalle que tengas en mente. Cuéntanos la idea y la armamos contigo.</p></details>
+      <details><summary>¿Graban el momento de la entrega?</summary><p>Sí. Grabamos la entrega para que veas su reacción y la guardes de recuerdo.</p></details>
+      <details><summary>¿La entrega siempre la hacen los ositos?</summary><p>Según el pedido, la entrega la hacen los ositos o una persona de nuestro equipo. Te lo confirmamos al reservar.</p></details>
     </div>
   </div>
 </section>
@@ -523,11 +622,38 @@ CONFIG.videos.forEach((v,k)=>{
 $("#anio").textContent=new Date().getFullYear();
 enlazarWA();
 
+// Menú de celular
+(function(){
+  const btn=document.querySelector(".menu-btn"), panel=$("#panel");
+  const poner=v=>{ document.body.classList.toggle("menu-abierto",v); btn.setAttribute("aria-expanded",v); btn.setAttribute("aria-label",v?"Cerrar menú":"Abrir menú"); panel.setAttribute("aria-hidden",!v); document.body.style.overflow=v?"hidden":""; };
+  btn.onclick=()=>poner(!document.body.classList.contains("menu-abierto"));
+  panel.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>poner(false)));
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape") poner(false); });
+})();
+
+// Frase grande: cada palabra se enciende al cruzar la línea de lectura
+(function(){
+  const p=document.querySelector("[data-lema]"); if(!p) return;
+  p.innerHTML=p.textContent.trim().split(/\s+/).map(w=>{ const r=w.startsWith("*"); w=w.replace(/\*/g,""); return `<span class="pal${r?" rosa":""}">${w}</span>`; }).join(" ");
+  const pals=p.querySelectorAll(".pal");
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)){ pals.forEach(x=>x.classList.add("on")); return; }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("on"); io.unobserve(e.target); } }),{rootMargin:"0px 0px -38% 0px"});
+  pals.forEach(x=>io.observe(x));
+})();
+
+// Menú: marca la sección que se está viendo
+(function(){
+  const links=[...document.querySelectorAll("nav a")]; const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if(!("IntersectionObserver" in window)) return;
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ links.forEach(a=>{ if(a.getAttribute("href")==="#"+e.target.id) a.setAttribute("aria-current","true"); else a.removeAttribute("aria-current"); }); } }),{rootMargin:"-45% 0px -50% 0px"});
+  secs.forEach(s=>obs.observe(s));
+})();
+
 // Animación al aparecer
-const piezas=document.querySelectorAll("main section .contenedor > *, .tarjeta, .paso, .video");
+const piezas=document.querySelectorAll("main section:not(#lema) .contenedor > *, .tarjeta, .paso, .video, .faq details");
 if("IntersectionObserver" in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
-  piezas.forEach((el,k)=>{ if(el.closest("#inicio")) return; el.classList.add("reveal"); if(el.matches(".tarjeta,.paso,.video")) el.style.transitionDelay=(([...el.parentNode.children].indexOf(el))%4)*90+"ms"; io.observe(el); });
+  piezas.forEach((el,k)=>{ if(el.closest("#inicio")) return; el.classList.add("reveal"); if(el.matches(".tarjeta,.paso,.video,.faq details")) el.style.transitionDelay=(([...el.parentNode.children].indexOf(el))%4)*90+"ms"; io.observe(el); });
   // Botón flotante oculto mientras se ve el botón del inicio
   const flot=document.querySelector(".wa-flotante"), cta=document.querySelector("#inicio .hero-texto");
   new IntersectionObserver(([e])=>flot.classList.toggle("oculto",e.isIntersecting)).observe(cta);
