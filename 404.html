@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Página no encontrada | Ositos Amorosos Cuenca</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/ositos-amorosos-cuenca/img/logo.webp">
+<link rel="icon" href="/img/logo.webp">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#FFF8F0;color:#4A3228;font-family:'Nunito',system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
@@ -18,10 +18,14 @@ a:hover{transform:translateY(-2px)}a:focus-visible{outline:3px solid #E890A5;out
 </head>
 <body>
 <main>
-  <img src="/ositos-amorosos-cuenca/img/logo.webp" alt="Logo Ositos Amorosos Cuenca">
+  <img id="logo404" src="/img/logo.webp" alt="Logo Ositos Amorosos Cuenca">
   <h1>Este osito se perdió en el camino</h1>
   <p>La página que buscas no existe. Vuelve al inicio y te ayudamos a preparar tu sorpresa.</p>
-  <a href="/ositos-amorosos-cuenca/">Volver al inicio</a>
+  <a id="inicio404" href="/">Volver al inicio</a>
 </main>
+<script>
+// Funciona tanto en ositosamorososcuenca.com como en la dirección de GitHub Pages
+if(location.hostname.endsWith("github.io")){ const b="/ositos-amorosos-cuenca/"; document.getElementById("inicio404").href=b; document.getElementById("logo404").src=b+"img/logo.webp"; }
+</script>
 </body>
 </html>

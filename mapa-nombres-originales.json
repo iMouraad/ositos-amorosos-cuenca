@@ -1,1347 +1,671 @@
 {
  "carrusel": [
   [
-   "01.jpg",
-   "527997491_618974377932354_5239362868366262257_n.jpg",
-   [
-    1080,
-    1351
-   ]
+   "01",
+   "WhatsApp Image 2026-11-29 at 11.14.33 PM.jpeg"
   ],
   [
-   "02.jpg",
-   "584019228_702242599605531_6831840475442347530_n.jpg",
-   [
-    1080,
-    1351
-   ]
+   "02",
+   "584019228_702242599605531_6831840475442347530_n.jpg"
   ],
   [
-   "03.jpg",
-   "612169656_740031012493356_8583900680603244522_n.jpg",
-   [
-    1080,
-    1351
-   ]
+   "03",
+   "612169656_740031012493356_8583900680603244522_n.jpg"
   ],
   [
-   "04.jpg",
-   "717440034_861570557006067_2094467014861042491_n.jpg",
-   [
-    1200,
-    1600
-   ]
+   "04",
+   "717440034_861570557006067_2094467014861042491_n.jpg"
   ],
   [
-   "05.jpg",
-   "854418373_976967855466336_8408412764443172698_n.jpg",
-   [
-    960,
-    1280
-   ]
+   "05",
+   "854418373_976967855466336_8408412764443172698_n.jpg"
   ],
   [
-   "06.jpg",
-   "917046325_1008494962313625_9213212448464866263_n.jpg",
-   [
-    1200,
-    1600
-   ]
+   "06",
+   "917046325_1008494962313625_9213212448464866263_n.jpg"
   ],
   [
-   "07.jpg",
-   "Celebración de cumpleaños con globos y osito.jpg",
-   [
-    1086,
-    1448
-   ]
+   "07",
+   "Celebración de cumpleaños con globos y osito.jpg"
   ],
   [
-   "08.jpg",
-   "Celebración de cumpleaños con osos gigantes.jpg",
-   [
-    1122,
-    1402
-   ]
-  ],
-  [
-   "09.jpg",
-   "Familia y oso mágico en la plaza цер.jpg",
-   [
-    1121,
-    1403
-   ]
+   "08",
+   "Familia y oso mágico en la plaza цер.jpg"
   ]
  ],
  "ositos": [
   [
-   "01.jpg",
-   "WhatsApp Image 2026-11-28 at 10.36.25 PM.jpeg",
-   [
-    734,
-    1061
-   ]
+   "01",
+   "WhatsApp Image 2026-11-28 at 10.36.25 PM.jpeg"
   ],
   [
-   "02.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.31 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "02",
+   "WhatsApp Image 2026-11-28 at 5.38.31 PM (1).jpeg"
   ],
   [
-   "03.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.31 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "03",
+   "WhatsApp Image 2026-11-28 at 5.38.31 PM (2).jpeg"
   ],
   [
-   "04.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.31 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "04",
+   "WhatsApp Image 2026-11-28 at 5.38.31 PM (3).jpeg"
   ],
   [
-   "05.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.36 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "05",
+   "WhatsApp Image 2026-11-28 at 5.38.36 PM (1).jpeg"
   ],
   [
-   "06.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.36 PM (3).jpeg",
-   [
-    675,
-    1200
-   ]
+   "06",
+   "WhatsApp Image 2026-11-28 at 5.38.36 PM (3).jpeg"
   ],
   [
-   "07.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.37 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "07",
+   "WhatsApp Image 2026-11-28 at 5.38.37 PM (1).jpeg"
   ],
   [
-   "08.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.37 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "08",
+   "WhatsApp Image 2026-11-28 at 5.38.37 PM.jpeg"
   ],
   [
-   "09.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.38 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "09",
+   "WhatsApp Image 2026-11-28 at 5.38.38 PM.jpeg"
   ],
   [
-   "10.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "10",
+   "WhatsApp Image 2026-11-28 at 5.38.39 PM.jpeg"
   ],
   [
-   "11.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.47 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "11",
+   "WhatsApp Image 2026-11-28 at 5.38.47 PM.jpeg"
   ],
   [
-   "12.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.49 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "12",
+   "WhatsApp Image 2026-11-28 at 5.38.49 PM.jpeg"
   ],
   [
-   "13.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.55 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "13",
+   "WhatsApp Image 2026-11-28 at 5.38.55 PM (2).jpeg"
   ],
   [
-   "14.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.40 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "14",
+   "WhatsApp Image 2026-11-28 at 5.46.40 PM.jpeg"
   ],
   [
-   "15.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.42 PM (2).jpeg",
-   [
-    675,
-    1200
-   ]
+   "15",
+   "WhatsApp Image 2026-11-28 at 5.46.42 PM (2).jpeg"
   ],
   [
-   "16.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.45 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "16",
+   "WhatsApp Image 2026-11-28 at 5.46.45 PM (1).jpeg"
   ],
   [
-   "17.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.45 PM (2).jpeg",
-   [
-    909,
-    1200
-   ]
+   "17",
+   "WhatsApp Image 2026-11-28 at 5.46.45 PM (2).jpeg"
   ],
   [
-   "18.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.45 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "18",
+   "WhatsApp Image 2026-11-28 at 5.46.45 PM.jpeg"
   ],
   [
-   "19.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.46 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "19",
+   "WhatsApp Image 2026-11-28 at 5.46.46 PM (1).jpeg"
   ],
   [
-   "20.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.46 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "20",
+   "WhatsApp Image 2026-11-28 at 5.46.46 PM.jpeg"
   ],
   [
-   "21.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.47 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "21",
+   "WhatsApp Image 2026-11-28 at 5.46.47 PM (1).jpeg"
   ],
   [
-   "22.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.47 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "22",
+   "WhatsApp Image 2026-11-28 at 5.46.47 PM.jpeg"
   ],
   [
-   "23.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.49 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "23",
+   "WhatsApp Image 2026-11-28 at 5.46.49 PM.jpeg"
   ],
   [
-   "24.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.01 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "24",
+   "WhatsApp Image 2026-11-28 at 5.47.01 PM.jpeg"
   ],
   [
-   "25.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM (3).jpeg",
-   [
-    675,
-    1200
-   ]
+   "25",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM (3).jpeg"
   ],
   [
-   "26.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM (5).jpeg",
-   [
-    900,
-    1200
-   ]
+   "26",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM (5).jpeg"
   ],
   [
-   "27.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "27",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM.jpeg"
   ],
   [
-   "28.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.07 PM (2).jpeg",
-   [
-    675,
-    1200
-   ]
+   "28",
+   "WhatsApp Image 2026-11-28 at 5.51.07 PM (2).jpeg"
   ],
   [
-   "29.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.08 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "29",
+   "WhatsApp Image 2026-11-28 at 5.51.08 PM (2).jpeg"
   ],
   [
-   "30.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.08 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "30",
+   "WhatsApp Image 2026-11-28 at 5.51.08 PM (3).jpeg"
   ],
   [
-   "31.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.09 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "31",
+   "WhatsApp Image 2026-11-28 at 5.51.09 PM (1).jpeg"
   ],
   [
-   "32.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.09 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "32",
+   "WhatsApp Image 2026-11-28 at 5.51.09 PM.jpeg"
   ],
   [
-   "33.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.11 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "33",
+   "WhatsApp Image 2026-11-28 at 5.51.11 PM (3).jpeg"
   ],
   [
-   "34.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.13 PM (2).jpeg",
-   [
-    675,
-    1200
-   ]
+   "34",
+   "WhatsApp Image 2026-11-28 at 5.51.13 PM (2).jpeg"
   ],
   [
-   "35.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.14 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "35",
+   "WhatsApp Image 2026-11-28 at 5.51.14 PM.jpeg"
   ],
   [
-   "36.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.15 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "36",
+   "WhatsApp Image 2026-11-28 at 5.51.15 PM (1).jpeg"
   ],
   [
-   "37.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.15 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "37",
+   "WhatsApp Image 2026-11-28 at 5.51.15 PM.jpeg"
   ],
   [
-   "38.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.40 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "38",
+   "WhatsApp Image 2026-11-28 at 5.51.40 PM (2).jpeg"
   ],
   [
-   "39.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.40 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "39",
+   "WhatsApp Image 2026-11-28 at 5.51.40 PM (3).jpeg"
   ],
   [
-   "40.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.40 PM (4).jpeg",
-   [
-    900,
-    1200
-   ]
+   "40",
+   "WhatsApp Image 2026-11-28 at 5.51.40 PM (4).jpeg"
   ],
   [
-   "41.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.40 PM (5).jpeg",
-   [
-    900,
-    1200
-   ]
+   "41",
+   "WhatsApp Image 2026-11-28 at 5.51.40 PM (5).jpeg"
   ],
   [
-   "42.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "42",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM (1).jpeg"
   ],
   [
-   "43.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "43",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM (2).jpeg"
   ],
   [
-   "44.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "44",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM (3).jpeg"
   ],
   [
-   "45.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM (4).jpeg",
-   [
-    900,
-    1200
-   ]
+   "45",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM (4).jpeg"
   ],
   [
-   "46.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM (5).jpeg",
-   [
-    900,
-    1200
-   ]
+   "46",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM (5).jpeg"
   ],
   [
-   "47.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM (6).jpeg",
-   [
-    900,
-    1200
-   ]
+   "47",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM (6).jpeg"
   ],
   [
-   "48.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.41 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "48",
+   "WhatsApp Image 2026-11-28 at 5.51.41 PM.jpeg"
   ],
   [
-   "49.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.42 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "49",
+   "WhatsApp Image 2026-11-28 at 5.51.42 PM (1).jpeg"
   ],
   [
-   "50.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.42 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "50",
+   "WhatsApp Image 2026-11-28 at 5.51.42 PM (2).jpeg"
   ],
   [
-   "51.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.42 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "51",
+   "WhatsApp Image 2026-11-28 at 5.51.42 PM (3).jpeg"
   ],
   [
-   "52.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.42 PM (4).jpeg",
-   [
-    900,
-    1200
-   ]
+   "52",
+   "WhatsApp Image 2026-11-28 at 5.51.42 PM (4).jpeg"
   ],
   [
-   "53.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.42 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "53",
+   "WhatsApp Image 2026-11-28 at 5.51.42 PM.jpeg"
   ],
   [
-   "54.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.43 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "54",
+   "WhatsApp Image 2026-11-28 at 5.51.43 PM (1).jpeg"
   ],
   [
-   "55.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.43 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "55",
+   "WhatsApp Image 2026-11-28 at 5.51.43 PM (2).jpeg"
   ],
   [
-   "56.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.43 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "56",
+   "WhatsApp Image 2026-11-28 at 5.51.43 PM (3).jpeg"
   ],
   [
-   "57.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.43 PM (4).jpeg",
-   [
-    900,
-    1200
-   ]
+   "57",
+   "WhatsApp Image 2026-11-28 at 5.51.43 PM (4).jpeg"
   ],
   [
-   "58.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.43 PM (5).jpeg",
-   [
-    900,
-    1200
-   ]
+   "58",
+   "WhatsApp Image 2026-11-28 at 5.51.43 PM (5).jpeg"
   ],
   [
-   "59.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.43 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "59",
+   "WhatsApp Image 2026-11-28 at 5.51.43 PM.jpeg"
   ]
  ],
  "arreglos": [
   [
-   "01.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM (4).jpeg",
-   [
-    1097,
-    1200
-   ]
+   "01",
+   "Gemini_Generated_Image_19aqhg19aqhg19aq.jpg"
   ],
   [
-   "02.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM (5).jpeg",
-   [
-    960,
-    1200
-   ]
+   "02",
+   "Romántico regalo de San Valentín en rosa y oro.png"
   ],
   [
-   "03.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM (6).jpeg",
-   [
-    900,
-    1200
-   ]
+   "03",
+   "WhatsApp Image 2026-11-28 at 5.38.35 PM (5).jpeg"
   ],
   [
-   "04.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM (1).jpeg",
-   [
-    1055,
-    1200
-   ]
+   "04",
+   "WhatsApp Image 2026-11-28 at 5.38.35 PM (6).jpeg"
   ],
   [
-   "05.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM (3).jpeg",
-   [
-    1200,
-    675
-   ]
+   "05",
+   "WhatsApp Image 2026-11-28 at 5.38.39 PM (3).jpeg"
   ],
   [
-   "06.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.43 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "06",
+   "WhatsApp Image 2026-11-28 at 5.46.43 PM (1).jpeg"
   ],
   [
-   "07.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.43 PM (2).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "07",
+   "WhatsApp Image 2026-11-28 at 5.46.43 PM (2).jpeg"
   ],
   [
-   "08.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.43 PM (3).jpeg",
-   [
-    1137,
-    1200
-   ]
+   "08",
+   "WhatsApp Image 2026-11-28 at 5.46.43 PM (3).jpeg"
   ],
   [
-   "09.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.43 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "09",
+   "WhatsApp Image 2026-11-28 at 5.46.43 PM.jpeg"
   ],
   [
-   "10.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.44 PM (1).jpeg",
-   [
-    1200,
-    1149
-   ]
+   "10",
+   "WhatsApp Image 2026-11-28 at 5.46.44 PM (2).jpeg"
   ],
   [
-   "11.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.44 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "11",
+   "WhatsApp Image 2026-11-28 at 5.46.44 PM.jpeg"
   ],
   [
-   "12.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.44 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "12",
+   "WhatsApp Image 2026-11-28 at 5.47.02 PM.jpeg"
   ],
   [
-   "13.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.02 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "13",
+   "WhatsApp Image 2026-11-28 at 5.47.03 PM (1).jpeg"
   ],
   [
-   "14.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.03 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "14",
+   "WhatsApp Image 2026-11-28 at 5.47.04 PM.jpeg"
   ],
   [
-   "15.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.04 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "15",
+   "WhatsApp Image 2026-11-28 at 5.47.06 PM.jpeg"
   ],
   [
-   "16.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.06 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "16",
+   "WhatsApp Image 2026-11-28 at 5.51.04 PM.jpeg"
   ],
   [
-   "17.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.04 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "17",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM (1).jpeg"
   ],
   [
-   "18.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "18",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM (2).jpeg"
   ],
   [
-   "19.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "19",
+   "WhatsApp Image 2026-11-28 at 5.51.07 PM (1).jpeg"
   ],
   [
-   "20.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.07 PM (1).jpeg",
-   [
-    1029,
-    1200
-   ]
+   "20",
+   "WhatsApp Image 2026-11-28 at 5.51.07 PM (3).jpeg"
   ],
   [
-   "21.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.07 PM (3).jpeg",
-   [
-    1200,
-    1149
-   ]
+   "21",
+   "WhatsApp Image 2026-11-28 at 5.51.08 PM.jpeg"
   ],
   [
-   "22.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.08 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "22",
+   "WhatsApp Image 2026-11-28 at 5.51.10 PM (1).jpeg"
   ],
   [
-   "23.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.10 PM (1).jpeg",
-   [
-    1200,
-    800
-   ]
+   "23",
+   "WhatsApp Image 2026-11-28 at 5.51.11 PM.jpeg"
   ],
   [
-   "24.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.11 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "24",
+   "WhatsApp Image 2026-11-28 at 5.51.40 PM (1).jpeg"
   ],
   [
-   "25.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.40 PM (1).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "25",
+   "caja_regalo_sin_logo.png"
   ]
  ],
  "flores": [
   [
-   "01.jpg",
-   "WhatsApp Image 2026-11-28 at 10.36.11 PM.jpeg",
-   [
-    736,
-    971
-   ]
+   "01",
+   "Gemini_Generated_Image_38dket38dket38dk.jpg"
   ],
   [
-   "02.jpg",
-   "WhatsApp Image 2026-11-28 at 10.36.35 PM.jpeg",
-   [
-    588,
-    583
-   ]
+   "02",
+   "Gemini_Generated_Image_3kkpwz3kkpwz3kkp.jpg"
   ],
   [
-   "03.jpg",
-   "WhatsApp Image 2026-11-28 at 10.37.00 PM.jpeg",
-   [
-    736,
-    891
-   ]
+   "03",
+   "Gemini_Generated_Image_6711rd6711rd6711.jpg"
   ],
   [
-   "04.jpg",
-   "WhatsApp Image 2026-11-28 at 10.37.13 PM.jpeg",
-   [
-    736,
-    696
-   ]
+   "04",
+   "Gemini_Generated_Image_82nq5282nq5282nq.jpg"
   ],
   [
-   "05.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.28 PM (3).jpeg",
-   [
-    1097,
-    1200
-   ]
+   "05",
+   "Gemini_Generated_Image_v3pyb8v3pyb8v3py.jpg"
   ],
   [
-   "06.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.28 PM (4).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "06",
+   "Ramo de Rosas con Ferrero Rocher.png"
   ],
   [
-   "07.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.30 PM.jpeg",
-   [
-    1096,
-    1200
-   ]
+   "07",
+   "Ramo de rosas y osito rosa festivo.png"
   ],
   [
-   "08.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.31 PM.jpeg",
-   [
-    844,
-    1200
-   ]
+   "08",
+   "WhatsApp Image 2026-11-28 at 10.36.11 PM.jpeg"
   ],
   [
-   "09.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.32 PM.jpeg",
-   [
-    1200,
-    675
-   ]
+   "09",
+   "WhatsApp Image 2026-11-28 at 10.37.00 PM.jpeg"
   ],
   [
-   "10.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.34 PM (1).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "10",
+   "WhatsApp Image 2026-11-28 at 10.37.13 PM.jpeg"
   ],
   [
-   "11.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "11",
+   "WhatsApp Image 2026-11-28 at 5.38.32 PM.jpeg"
   ],
   [
-   "12.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM (2).jpeg",
-   [
-    1200,
-    674
-   ]
+   "12",
+   "WhatsApp Image 2026-11-28 at 5.38.35 PM (1).jpeg"
   ],
   [
-   "13.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM (3).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "13",
+   "WhatsApp Image 2026-11-28 at 5.38.39 PM (6).jpeg"
   ],
   [
-   "14.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.35 PM.jpeg",
-   [
-    1200,
-    674
-   ]
+   "14",
+   "WhatsApp Image 2026-11-28 at 5.46.39 PM (1).jpeg"
   ],
   [
-   "15.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM (6).jpeg",
-   [
-    1200,
-    674
-   ]
+   "15",
+   "WhatsApp Image 2026-11-28 at 5.46.39 PM.jpeg"
   ],
   [
-   "16.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.40 PM (1).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "16",
+   "WhatsApp Image 2026-11-28 at 5.46.41 PM (1).jpeg"
   ],
   [
-   "17.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.40 PM.jpeg",
-   [
-    1200,
-    1200
-   ]
+   "17",
+   "WhatsApp Image 2026-11-28 at 5.46.41 PM.jpeg"
   ],
   [
-   "18.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.53 PM.jpeg",
-   [
-    960,
-    1200
-   ]
+   "18",
+   "WhatsApp Image 2026-11-28 at 5.46.42 PM (1).jpeg"
   ],
   [
-   "19.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (4).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "19",
+   "WhatsApp Image 2026-11-28 at 5.46.42 PM.jpeg"
   ],
   [
-   "20.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.39 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "20",
+   "WhatsApp Image 2026-11-28 at 5.47.03 PM.jpeg"
   ],
   [
-   "21.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.39 PM.jpeg",
-   [
-    960,
-    960
-   ]
+   "21",
+   "WhatsApp Image 2026-11-28 at 5.47.05 PM.jpeg"
   ],
   [
-   "22.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.41 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "22",
+   "WhatsApp Image 2026-11-28 at 5.51.04 PM (1).jpeg"
   ],
   [
-   "23.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.41 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "23",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM (4).jpeg"
   ],
   [
-   "24.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.42 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "24",
+   "WhatsApp Image 2026-11-28 at 5.51.06 PM (6).jpeg"
   ],
   [
-   "25.jpg",
-   "WhatsApp Image 2026-11-28 at 5.46.42 PM.jpeg",
-   [
-    900,
-    1200
-   ]
+   "25",
+   "WhatsApp Image 2026-11-28 at 5.51.07 PM.jpeg"
   ],
   [
-   "26.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.03 PM.jpeg",
-   [
-    882,
-    1200
-   ]
+   "26",
+   "WhatsApp Image 2026-11-28 at 5.51.11 PM (1).jpeg"
   ],
   [
-   "27.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.05 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "27",
+   "WhatsApp Image 2026-11-28 at 5.51.11 PM (2).jpeg"
   ],
   [
-   "28.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.04 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "28",
+   "WhatsApp Image 2026-11-28 at 5.51.12 PM (1).jpeg"
   ],
   [
-   "29.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM (4).jpeg",
-   [
-    1200,
-    1147
-   ]
+   "29",
+   "WhatsApp Image 2026-11-28 at 5.51.12 PM (2).jpeg"
   ],
   [
-   "30.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.06 PM (6).jpeg",
-   [
-    1174,
-    1200
-   ]
+   "30",
+   "WhatsApp Image 2026-11-28 at 5.51.12 PM.jpeg"
   ],
   [
-   "31.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.07 PM.jpeg",
-   [
-    1200,
-    1200
-   ]
+   "31",
+   "WhatsApp Image 2026-11-28 at 5.51.14 PM (1).jpeg"
   ],
   [
-   "32.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.11 PM (1).jpeg",
-   [
-    675,
-    1200
-   ]
+   "32",
+   "WhatsApp Image 2026-11-28 at 5.51.14 PM (2).jpeg"
   ],
   [
-   "33.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.11 PM (2).jpeg",
-   [
-    675,
-    1200
-   ]
+   "33",
+   "WhatsApp Image 2026-11-28 at 5.51.15 PM (2).jpeg"
   ],
   [
-   "34.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.12 PM (1).jpeg",
-   [
-    1200,
-    1145
-   ]
+   "34",
+   "WhatsApp Image 2026-11-28 at 5.51.15 PM (3).jpeg"
   ],
   [
-   "35.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.12 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "35",
+   "ramo_rosas_sin_logo.png"
   ],
   [
-   "36.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.12 PM.jpeg",
-   [
-    900,
-    1200
-   ]
-  ],
-  [
-   "37.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.14 PM (1).jpeg",
-   [
-    1200,
-    675
-   ]
-  ],
-  [
-   "38.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.14 PM (2).jpeg",
-   [
-    736,
-    920
-   ]
-  ],
-  [
-   "39.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.15 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
-  ],
-  [
-   "40.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.15 PM (3).jpeg",
-   [
-    1062,
-    1200
-   ]
+   "36",
+   "ramo_sin_logo.png"
   ]
  ],
  "peluches": [
   [
-   "01.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.25 PM.jpeg",
-   [
-    1047,
-    1200
-   ]
+   "01",
+   "Gemini_Generated_Image_1c2xqy1c2xqy1c2x.jpg"
   ],
   [
-   "02.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.26 PM.jpeg",
-   [
-    1044,
-    1200
-   ]
+   "02",
+   "Gemini_Generated_Image_4khw4t4khw4t4khw.jpg"
   ],
   [
-   "03.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.27 PM.jpeg",
-   [
-    800,
-    1200
-   ]
+   "03",
+   "Gemini_Generated_Image_9exlzf9exlzf9exl.jpg"
   ],
   [
-   "04.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.28 PM (1).jpeg",
-   [
-    800,
-    1200
-   ]
+   "04",
+   "Gemini_Generated_Image_a0puoba0puoba0pu.jpg"
   ],
   [
-   "05.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.28 PM (2).jpeg",
-   [
-    800,
-    1200
-   ]
+   "05",
+   "Gemini_Generated_Image_hg0erxhg0erxhg0e.jpg"
   ],
   [
-   "06.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.28 PM.jpeg",
-   [
-    800,
-    1200
-   ]
+   "06",
+   "Gemini_Generated_Image_hvtab8hvtab8hvta.jpg"
   ],
   [
-   "07.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.36 PM (2).jpeg",
-   [
-    675,
-    1200
-   ]
+   "07",
+   "Gemini_Generated_Image_ife9rpife9rpife9.jpg"
   ],
   [
-   "08.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM (2).jpeg",
-   [
-    675,
-    1200
-   ]
+   "08",
+   "Osito azul de 55 centímetros.png"
   ],
   [
-   "09.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM (4).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "09",
+   "Osito de peluche entre corazones y rosas.png"
   ],
   [
-   "10.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.39 PM (5).jpeg",
-   [
-    1096,
-    1200
-   ]
+   "10",
+   "Osito lavanda entre corazones rosas.png"
   ],
   [
-   "11.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.53 PM (2).jpeg",
-   [
-    900,
-    1200
-   ]
+   "11",
+   "Osito morado de 55 centímetros.png"
   ],
   [
-   "12.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.53 PM (3).jpeg",
-   [
-    900,
-    1200
-   ]
+   "12",
+   "Osito romántico entre corazones y rosas.png"
   ],
   [
-   "13.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (1).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "13",
+   "Osito rosa de San Valentín con medida 55 cm.png"
   ],
   [
-   "14.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (2).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "14",
+   "Oso de peluche entre rosas y luces cálidas.png"
   ],
   [
-   "15.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (3).jpeg",
-   [
-    675,
-    1200
-   ]
+   "15",
+   "WhatsApp Image 2026-11-28 at 5.38.25 PM.jpeg"
   ],
   [
-   "16.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (5).jpeg",
-   [
-    1000,
-    1200
-   ]
+   "16",
+   "WhatsApp Image 2026-11-28 at 5.38.26 PM.jpeg"
   ],
   [
-   "17.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (6).jpeg",
-   [
-    675,
-    1200
-   ]
+   "17",
+   "WhatsApp Image 2026-11-28 at 5.38.36 PM (2).jpeg"
   ],
   [
-   "18.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM (7).jpeg",
-   [
-    675,
-    1200
-   ]
+   "18",
+   "WhatsApp Image 2026-11-28 at 5.38.39 PM (2).jpeg"
   ],
   [
-   "19.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.54 PM.jpeg",
-   [
-    1097,
-    1200
-   ]
+   "19",
+   "WhatsApp Image 2026-11-28 at 5.38.39 PM (5).jpeg"
   ],
   [
-   "20.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.55 PM (1).jpeg",
-   [
-    1023,
-    1200
-   ]
+   "20",
+   "WhatsApp Image 2026-11-28 at 5.38.54 PM (3).jpeg"
   ],
   [
-   "21.jpg",
-   "WhatsApp Image 2026-11-28 at 5.38.55 PM.jpeg",
-   [
-    1026,
-    1200
-   ]
+   "21",
+   "WhatsApp Image 2026-11-28 at 5.38.54 PM (7).jpeg"
   ],
   [
-   "22.jpg",
-   "WhatsApp Image 2026-11-28 at 5.47.04 PM (1).jpeg",
-   [
-    1200,
-    1200
-   ]
+   "22",
+   "WhatsApp Image 2026-11-28 at 5.38.55 PM (1).jpeg"
   ],
   [
-   "23.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.03 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "23",
+   "WhatsApp Image 2026-11-28 at 5.47.04 PM (1).jpeg"
   ],
   [
-   "24.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.03 PM.jpeg",
-   [
-    1200,
-    865
-   ]
+   "24",
+   "WhatsApp Image 2026-11-28 at 5.51.03 PM (1).jpeg"
   ],
   [
-   "25.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.05 PM (1).jpeg",
-   [
-    900,
-    1200
-   ]
+   "25",
+   "WhatsApp Image 2026-11-28 at 5.51.03 PM.jpeg"
   ],
   [
-   "26.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.05 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "26",
+   "WhatsApp Image 2026-11-28 at 5.51.05 PM (1).jpeg"
   ],
   [
-   "27.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.07 PM (4).jpeg",
-   [
-    900,
-    1200
-   ]
+   "27",
+   "WhatsApp Image 2026-11-28 at 5.51.05 PM.jpeg"
   ],
   [
-   "28.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.08 PM (1).jpeg",
-   [
-    800,
-    1200
-   ]
+   "28",
+   "WhatsApp Image 2026-11-28 at 5.51.07 PM (4).jpeg"
   ],
   [
-   "29.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.10 PM.jpeg",
-   [
-    675,
-    1200
-   ]
+   "29",
+   "WhatsApp Image 2026-11-28 at 5.51.08 PM (1).jpeg"
   ],
   [
-   "30.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.13 PM (1).jpeg",
-   [
-    960,
-    1200
-   ]
+   "30",
+   "WhatsApp Image 2026-11-28 at 5.51.10 PM.jpeg"
   ],
   [
-   "31.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.13 PM (3).jpeg",
-   [
-    675,
-    1200
-   ]
+   "31",
+   "WhatsApp Image 2026-11-28 at 5.51.13 PM (3).jpeg"
   ],
   [
-   "32.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.13 PM.jpeg",
-   [
-    1200,
-    1200
-   ]
-  ],
-  [
-   "33.jpg",
-   "WhatsApp Image 2026-11-28 at 5.51.40 PM.jpeg",
-   [
-    1200,
-    1200
-   ]
+   "32",
+   "WhatsApp Image 2026-11-28 at 5.51.40 PM.jpeg"
   ]
  ],
- "logo": [
-  "583951830_704263072736817_7661935480135682362_n.jpg",
+ "desayunos": [
   [
-   400,
-   400
+   "01",
+   "WhatsApp Image 2026-11-30 at 9.24.38 PM (1).jpeg"
+  ],
+  [
+   "02",
+   "WhatsApp Image 2026-11-30 at 9.24.38 PM.jpeg"
+  ],
+  [
+   "03",
+   "WhatsApp Image 2026-11-30 at 9.24.39 PM (1).jpeg"
+  ],
+  [
+   "04",
+   "WhatsApp Image 2026-11-30 at 9.24.39 PM.jpeg"
   ]
- ]
+ ],
+ "novedades": "WhatsApp Image 2026-11-30 at 12.34.29 PM.jpeg"
 }
