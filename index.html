@@ -357,6 +357,13 @@ footer small{opacity:.7}
   .sticker{font-size:.8rem;padding:6px 10px}
   .tarjeta h3{font-size:.92rem}
 }
+/* Pantallas muy angostas o con mucho zoom */
+@media (max-width:300px){
+  .marca span{display:none}
+  .chip-inicio{font-size:.75rem}
+  .hero h1{font-size:1.7rem}
+  .barra{gap:6px}
+}
 @media (orientation:landscape) and (max-height:520px){
   #inicio{min-height:auto;padding-top:96px}
   .hero{grid-template-columns:1fr 1fr;grid-template-areas:"titulo fotos" "texto fotos";align-items:center}
