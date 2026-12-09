@@ -101,7 +101,7 @@ nav a[aria-current]{background:var(--marron);color:#fff}
 .panel .btn-wa{font-size:1.1rem;margin-top:14px}
 .menu-abierto .panel{opacity:1;pointer-events:auto}
 .menu-abierto .panel a{opacity:1;transform:none}
-.menu-abierto .panel a:nth-child(2){transition-delay:60ms}.menu-abierto .panel a:nth-child(3){transition-delay:120ms}.menu-abierto .panel a:nth-child(4){transition-delay:180ms}.menu-abierto .panel a:nth-child(5){transition-delay:240ms}.menu-abierto .panel a:nth-child(6){transition-delay:300ms}.menu-abierto .panel a:nth-child(7){transition-delay:340ms}
+.menu-abierto .panel a:nth-child(2){transition-delay:60ms}.menu-abierto .panel a:nth-child(3){transition-delay:120ms}.menu-abierto .panel a:nth-child(4){transition-delay:180ms}.menu-abierto .panel a:nth-child(5){transition-delay:240ms}.menu-abierto .panel a:nth-child(6){transition-delay:300ms}.menu-abierto .panel a:nth-child(7){transition-delay:340ms}.menu-abierto .panel a:nth-child(8){transition-delay:380ms}
 
 /* ============ INICIO ============ */
 #inicio{min-height:100vh;min-height:100svh;padding:112px 0 90px;background:var(--crema);overflow:hidden;display:flex;align-items:center}
@@ -132,6 +132,12 @@ nav a[aria-current]{background:var(--marron);color:#fff}
 .prueba li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.75);border:1px solid #fff;border-radius:999px;padding:7px 14px 7px 8px;font-size:.9rem;font-weight:700;color:var(--marron-suave);box-shadow:var(--sombra-suave)}
 .prueba li i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--menta)}
 .prueba li:nth-child(2) i{background:var(--mantequilla)}
+.prueba li:nth-child(3) i{background:var(--lila)}
+.promo{display:flex;align-items:center;gap:14px;margin-top:18px;background:var(--rosa-fuerte);color:#fff;border-radius:22px;padding:14px 18px;box-shadow:0 14px 30px -16px rgba(201,80,111,.8);max-width:520px}
+.hero-texto .promo p{font-size:.98rem;line-height:1.4;color:#fff;margin:0}
+.promo strong{font-family:var(--titulos);font-weight:600;font-size:1.05rem}
+.promo-ico{flex:none;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.promo-ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .prueba li svg{width:15px;height:15px;stroke:var(--marron);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
 /* Pila de polaroids con el carrusel */
@@ -310,6 +316,17 @@ nav a[aria-current]{background:var(--marron);color:#fff}
 .carta .cierre{font-family:var(--titulos);font-weight:600;font-size:1.2rem;margin-top:1.6rem}
 .carta .frase-final{font-family:var(--titulos);font-weight:600;font-size:clamp(1.3rem,3vw,1.6rem);color:var(--rosa-hondo);margin-bottom:0}
 
+/* ============ MISIÓN Y VISIÓN ============ */
+#mision-vision{background:var(--rosa-suave);padding-top:0}
+.mv{display:grid;gap:20px;max-width:1100px;margin:0 auto}
+.mv-card{background:#fff;border-radius:32px;padding:30px 24px;box-shadow:var(--sombra-suave)}
+.mv-card:nth-child(2){background:var(--marron);color:#fff}
+.mv-card:nth-child(2) p{color:rgba(255,255,255,.9)}
+.mv-card h2{font-size:clamp(1.5rem,3.6vw,2.1rem);margin-bottom:1rem}
+.mv-card p{font-size:1.04rem;line-height:1.7;margin-bottom:1rem;color:var(--marron)}
+.mv-card .mv-frase{font-family:var(--titulos);font-weight:600;font-size:1.12rem;color:var(--rosa-hondo);margin-bottom:0}
+.mv-card:nth-child(2) .mv-frase{color:var(--rosa)}
+
 /* ============ PREGUNTAS ============ */
 #preguntas{background:var(--blanco)}
 .faq{max-width:800px;margin:0 auto;display:grid;gap:12px;text-align:left}
@@ -397,6 +414,8 @@ footer small{opacity:.7}
   .perso{grid-template-columns:150px 1fr;padding:40px 44px;gap:36px}
   .perso-oso{width:140px}
   .carta{padding:56px 64px}
+  .mv{grid-template-columns:1fr 1fr;gap:28px}
+  .mv-card{padding:44px 40px}
   .pasos{grid-template-columns:repeat(2,1fr);gap:26px}
   .camino-linea{display:none}
   .paso{flex-direction:column;align-items:center;text-align:center}
@@ -453,6 +472,7 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
   <a href="#como">Cómo funciona</a>
   <a href="#nosotros">Nosotros</a>
   <a href="#historia">Nuestra historia</a>
+  <a href="#mision-vision">Misión y visión</a>
   <a href="#preguntas">Preguntas</a>
   <a class="btn-wa" data-wa="Hola, quiero reservar una sorpresa con ositos"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Reservar por WhatsApp</a>
 </div>
@@ -490,7 +510,12 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
       <ul class="prueba" data-anim>
         <li><i><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i>Entregas en Cuenca</li>
         <li><i><svg viewBox="0 0 24 24"><path d="m23 7-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></i>Grabamos su reacción</li>
+        <li><i><svg viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i>Local en Totoracocha</li>
       </ul>
+      <div class="promo" data-anim>
+        <span class="promo-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 3 5 6 7 7.5 12 8 12 8zm0 0s2-5 4.5-5S19 6 17 7.5 12 8 12 8z"/></svg></span>
+        <p><strong>Estamos comprometidos con nuestros fieles clientes</strong><br>Cada mes tendremos promociones</p>
+      </div>
     </div>
   </div>
 </section>
@@ -616,6 +641,29 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
   </div>
 </section>
 
+<!-- MISIÓN Y VISIÓN -->
+<section id="mision-vision">
+  <div class="contenedor">
+    <div class="mv">
+      <article class="mv-card" data-anim>
+        <span class="etiqueta-sec"><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Misión</span>
+        <h2>Misión de Ositos Amorosos Cuenca 🧸❤️</h2>
+        <p>Nuestra misión es transmitir amor, alegría y emociones a través de detalles personalizados, arreglos florales y sorpresas especiales, elaborados con dedicación, creatividad y calidad.</p>
+        <p>Nos comprometemos a ser los mejores cómplices de nuestros clientes, acortando distancias y fortaleciendo los lazos familiares y afectivos, especialmente de quienes se encuentran lejos de sus seres queridos. 🇪🇨🇺🇸</p>
+        <p>Brindamos un servicio confiable, responsable y lleno de amor, convirtiendo cada entrega en un momento inolvidable, siempre con el toque especial del patrón.</p>
+        <p class="mv-frase">Porque no existe distancia que impida demostrar cuánto amas, extrañas y valoras a tus seres queridos. 🌎💝</p>
+      </article>
+      <article class="mv-card" data-anim>
+        <span class="etiqueta-sec"><svg viewBox="0 0 24 24" fill="var(--rosa-fuerte)"><use href="#ico-corazon"/></svg>Visión</span>
+        <h2>Visión de Ositos Amorosos Cuenca</h2>
+        <p>Ser un emprendimiento líder en Cuenca y reconocido a nivel nacional e internacional por crear momentos inolvidables a través de detalles personalizados, llenos de amor, creatividad y emoción.</p>
+        <p>Buscamos unir corazones, fortalecer los lazos familiares y demostrar que no existe distancia que impida expresar el amor hacia nuestros seres queridos, brindando un servicio de calidad, confianza y responsabilidad, siempre con el toque especial del patrón. 🧸❤️🇪🇨🇺🇸</p>
+        <p class="mv-frase">Nuestro sueño: ser el puente que conecta a las familias ecuatorianas que se encuentran en diferentes partes del mundo, transformando la distancia en abrazos, sonrisas y recuerdos inolvidables. 🌎💝</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- 3.6 REDES -->
 <section id="redes">
   <div class="contenedor centro">
@@ -660,7 +708,8 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
         <p class="lead">Escríbenos por WhatsApp y dinos para quién es y para cuándo.</p>
         <a class="btn-wa" data-wa="Hola, quiero reservar una sorpresa. Es para..."><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg>Escribir al 098 377 4115</a>
         <ul class="datos">
-          <li>Zona de servicio: Cuenca</li>
+          <li>Local físico: <a href="https://www.google.com/maps/search/?api=1&query=Altiplano%20y%20Pintag%2C%20Totoracocha%2C%20Cuenca%2C%20Ecuador" target="_blank" rel="noopener">Altiplano y Pintag, esquina, sector Totoracocha - Cuenca</a></li>
+          <li>Zona de servicio: Cuenca y alrededores</li>
           <li>TikTok: <a href="https://www.tiktok.com/@ositos_amorosos_cuenca" target="_blank" rel="noopener">@ositos_amorosos_cuenca</a></li>
           <li>Facebook: <a href="https://www.facebook.com/profile.php?id=100094593905218" target="_blank" rel="noopener">Ositos Amorosos Cuenca</a></li>
         </ul>
@@ -680,6 +729,7 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentEle
     <a href="https://www.youtube.com/@OsitosAmorososCuencaS.A.S" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><use href="#ico-yt"/></svg></a>
     <a data-wa="Hola, quiero información" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><use href="#ico-wa"/></svg></a>
   </div>
+  <p style="margin:0 0 10px;opacity:.85">Local: <a href="https://www.google.com/maps/search/?api=1&query=Altiplano%20y%20Pintag%2C%20Totoracocha%2C%20Cuenca%2C%20Ecuador" target="_blank" rel="noopener" style="color:#fff">Altiplano y Pintag, esquina, sector Totoracocha - Cuenca</a></p>
   <small>Cuenca, Ecuador · <span id="anio"></span></small>
 </footer>
 
@@ -1005,6 +1055,6 @@ addEventListener("DOMContentLoaded",()=>{
   addEventListener("load",()=>ScrollTrigger.refresh());
 });
 </script>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ositos Amorosos Cuenca","url":"https://ositosamorososcuenca.com/","image":"https://ositosamorososcuenca.com/img/og-logo.jpg","telephone":"+593983774115","areaServed":"Cuenca, Ecuador","address":{"@type":"PostalAddress","addressLocality":"Cuenca","addressCountry":"EC"},"sameAs":["https://www.tiktok.com/@ositos_amorosos_cuenca","https://www.facebook.com/profile.php?id=100094593905218","https://www.instagram.com/ositos_amorosos_cuenca/","https://www.youtube.com/@OsitosAmorososCuencaS.A.S"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿En qué zonas hacen entregas?","acceptedAnswer":{"@type":"Answer","text":"Atendemos en la ciudad de Cuenca y sus alrededores: San José de Raranga, Quingeo, Cumbe, Tarqui, Santa Ana, Azogues, Biblián, Cañar, Paute, Gualaceo y muchos lugares más. Si tu dirección no está en la lista, escríbenos y lo revisamos contigo."}},{"@type":"Question","name":"¿Cuánto cuesta una sorpresa?","acceptedAnswer":{"@type":"Answer","text":"Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto."}},{"@type":"Question","name":"¿Con cuánto tiempo debo reservar?","acceptedAnswer":{"@type":"Answer","text":"Mientras antes, mejor, sobre todo en fechas como San Valentín o Navidad. Mándanos la fecha y la hora y te confirmamos si hay disponibilidad."}},{"@type":"Question","name":"¿Puedo elegir el osito?","acceptedAnswer":{"@type":"Answer","text":"Sí. Por WhatsApp te mostramos las temáticas disponibles y eliges la que más le guste a esa persona."}},{"@type":"Question","name":"¿Qué puedo enviar con el osito?","acceptedAnswer":{"@type":"Answer","text":"Flores, arreglos, peluches u otro detalle que tengas en mente."}},{"@type":"Question","name":"¿Graban el momento de la entrega?","acceptedAnswer":{"@type":"Answer","text":"Sí. Grabamos la entrega para que veas su reacción y la guardes de recuerdo."}},{"@type":"Question","name":"¿La entrega siempre la hacen los ositos?","acceptedAnswer":{"@type":"Answer","text":"Según el pedido, la entrega la hacen los ositos o una persona de nuestro equipo."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ositos Amorosos Cuenca","url":"https://ositosamorososcuenca.com/","image":"https://ositosamorososcuenca.com/img/og-logo.jpg","telephone":"+593983774115","areaServed":"Cuenca, Ecuador","address":{"@type":"PostalAddress","streetAddress":"Altiplano y Pintag, esquina, sector Totoracocha","addressLocality":"Cuenca","addressRegion":"Azuay","addressCountry":"EC"},"sameAs":["https://www.tiktok.com/@ositos_amorosos_cuenca","https://www.facebook.com/profile.php?id=100094593905218","https://www.instagram.com/ositos_amorosos_cuenca/","https://www.youtube.com/@OsitosAmorososCuencaS.A.S"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿En qué zonas hacen entregas?","acceptedAnswer":{"@type":"Answer","text":"Atendemos en la ciudad de Cuenca y sus alrededores: San José de Raranga, Quingeo, Cumbe, Tarqui, Santa Ana, Azogues, Biblián, Cañar, Paute, Gualaceo y muchos lugares más. Si tu dirección no está en la lista, escríbenos y lo revisamos contigo."}},{"@type":"Question","name":"¿Cuánto cuesta una sorpresa?","acceptedAnswer":{"@type":"Answer","text":"Depende del osito, del obsequio y del lugar de la entrega. Escríbenos por WhatsApp y te pasamos el valor exacto."}},{"@type":"Question","name":"¿Con cuánto tiempo debo reservar?","acceptedAnswer":{"@type":"Answer","text":"Mientras antes, mejor, sobre todo en fechas como San Valentín o Navidad. Mándanos la fecha y la hora y te confirmamos si hay disponibilidad."}},{"@type":"Question","name":"¿Puedo elegir el osito?","acceptedAnswer":{"@type":"Answer","text":"Sí. Por WhatsApp te mostramos las temáticas disponibles y eliges la que más le guste a esa persona."}},{"@type":"Question","name":"¿Qué puedo enviar con el osito?","acceptedAnswer":{"@type":"Answer","text":"Flores, arreglos, peluches u otro detalle que tengas en mente."}},{"@type":"Question","name":"¿Graban el momento de la entrega?","acceptedAnswer":{"@type":"Answer","text":"Sí. Grabamos la entrega para que veas su reacción y la guardes de recuerdo."}},{"@type":"Question","name":"¿La entrega siempre la hacen los ositos?","acceptedAnswer":{"@type":"Answer","text":"Según el pedido, la entrega la hacen los ositos o una persona de nuestro equipo."}}]}]</script>
 </body>
 </html>
